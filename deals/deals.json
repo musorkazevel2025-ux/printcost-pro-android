@@ -1,9 +1,28 @@
 {
-  "updatedAt": "2026-11-29T20:30:41.362712+00:00",
+  "updatedAt": "2026-11-30T08:12:37.209433+00:00",
   "country": "IL",
   "source": "Deal4Real / Amazon",
-  "count": 444,
+  "count": 458,
   "deals": [
+    {
+      "asin": "B0BPJJ7W52",
+      "title": "MIKA3D 16 Colors Silk Shiny PLA Filament Sample Pack, Each Color 4 Meter Length, Total 64m Silk Shiny PLA 3D Printer 3D Pen Material Refill Sample Pack",
+      "url": "https://www.amazon.com/dp/B0BPJJ7W52",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0BPJJ7W52.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 6.0,
+      "priceIls": 21.0,
+      "priceDisplay": "$6 · ₪21",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:35.163211+00:00",
+      "source": "Deal4Real"
+    },
     {
       "asin": "B0F8N4S19G",
       "title": "Burnt Titanium Chameleon PLA 1.75mm 250g ColorShift Glitter 3D Filament FDM",
@@ -20,7 +39,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.002044+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.411120+00:00",
       "source": "Deal4Real"
     },
     {
@@ -39,7 +58,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.661862+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.239376+00:00",
       "source": "Deal4Real"
     },
     {
@@ -58,7 +77,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.549939+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.229910+00:00",
       "source": "Deal4Real"
     },
     {
@@ -77,7 +96,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.865102+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.038738+00:00",
       "source": "Deal4Real"
     },
     {
@@ -96,26 +115,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.011071+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0BPJJ7W52",
-      "title": "MIKA3D 16 Colors Silk Shiny PLA Filament Sample Pack, Each Color 4 Meter Length, Total 64m Silk Shiny PLA 3D Printer 3D Pen Material Refill Sample Pack",
-      "url": "https://www.amazon.com/dp/B0BPJJ7W52",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0BPJJ7W52.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 8.0,
-      "priceIls": 27.0,
-      "priceDisplay": "$8 · ₪27",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.525043+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.591800+00:00",
       "source": "Deal4Real"
     },
     {
@@ -134,7 +134,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.717732+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.267648+00:00",
       "source": "Deal4Real"
     },
     {
@@ -153,7 +153,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.617102+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.743713+00:00",
       "source": "Deal4Real"
     },
     {
@@ -172,7 +172,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.752570+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.471166+00:00",
       "source": "Deal4Real"
     },
     {
@@ -191,7 +191,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.678599+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.443878+00:00",
       "source": "Deal4Real"
     },
     {
@@ -210,7 +210,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.638660+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.939110+00:00",
       "source": "Deal4Real"
     },
     {
@@ -229,7 +229,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.322674+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.270168+00:00",
       "source": "Deal4Real"
     },
     {
@@ -248,7 +248,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.438361+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.314976+00:00",
       "source": "Deal4Real"
     },
     {
@@ -267,26 +267,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.809764+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GXK88N5J",
-      "title": "SOLEYIN PETG Filament, 3D Printer Filament 1.75mm 1KG White",
-      "url": "https://www.amazon.com/dp/B0GXK88N5J",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GXK88N5J.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 10.0,
-      "priceIls": 35.0,
-      "priceDisplay": "$10 · ₪35",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.212389+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.500227+00:00",
       "source": "Deal4Real"
     },
     {
@@ -305,7 +286,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.438405+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.790481+00:00",
       "source": "Deal4Real"
     },
     {
@@ -324,7 +305,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.634251+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.224741+00:00",
       "source": "Deal4Real"
     },
     {
@@ -343,7 +324,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.057818+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.439668+00:00",
       "source": "Deal4Real"
     },
     {
@@ -362,7 +343,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.280820+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.568910+00:00",
       "source": "Deal4Real"
     },
     {
@@ -381,26 +362,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.419208+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.640381+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B073W1S4VN",
-      "title": "Gizmo Dorks Flexible TPU Filament for 3D Printers 1.75mm 200g, Red",
-      "url": "https://www.amazon.com/dp/B073W1S4VN",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B073W1S4VN.01.LZZZZZZZ.jpg",
+      "asin": "B0FNWTK9S4",
+      "title": "Conjure PLA+ 1.75mm 3D Printer Filament, PLA Plus with Dimensional Accuracy +/- 0.02mm, Higher Strength and Toughness, Neatly Wound, No Clogging, Fits for Most FDM 3D Printers, Blue 1KG",
+      "url": "https://www.amazon.com/dp/B0FNWTK9S4",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FNWTK9S4.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
-      "material": "TPU",
-      "price": 11.0,
-      "priceIls": 36.0,
-      "priceDisplay": "$11 · ₪36",
+      "material": "PLA+",
+      "price": 10.0,
+      "priceIls": 33.0,
+      "priceDisplay": "$10 · ₪33",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.453159+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.186634+00:00",
       "source": "Deal4Real"
     },
     {
@@ -419,7 +400,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.506809+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.880796+00:00",
       "source": "Deal4Real"
     },
     {
@@ -438,26 +419,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.623498+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0FNCWYT1H",
-      "title": "PETG 3D Printer Filament, Neatly Wound 1.75mm Printer Filament, Dimensional Accuracy +/- 0.02mm, 1Kg Spool(2.2lbs) Fit for Most FDM 3D Printers Multicolor (Army Green)",
-      "url": "https://www.amazon.com/dp/B0FNCWYT1H",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FNCWYT1H.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 11.0,
-      "priceIls": 38.0,
-      "priceDisplay": "$11 · ₪38",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.324134+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.417070+00:00",
       "source": "Deal4Real"
     },
     {
@@ -476,7 +438,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.525416+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.881509+00:00",
       "source": "Deal4Real"
     },
     {
@@ -495,7 +457,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.581680+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.910298+00:00",
       "source": "Deal4Real"
     },
     {
@@ -514,7 +476,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.667060+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.953153+00:00",
       "source": "Deal4Real"
     },
     {
@@ -533,7 +495,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.695301+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.967496+00:00",
       "source": "Deal4Real"
     },
     {
@@ -552,7 +514,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.949476+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.081961+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GHXTP3JK",
+      "title": "Creality Refill PETG Filament for Bambu Lab Reusable Spools,1KG Black PETG",
+      "url": "https://www.amazon.com/dp/B0GHXTP3JK",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GHXTP3JK.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 11.0,
+      "priceIls": 37.0,
+      "priceDisplay": "$11 · ₪37",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:32.140046+00:00",
       "source": "Deal4Real"
     },
     {
@@ -571,7 +552,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.092125+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.154406+00:00",
       "source": "Deal4Real"
     },
     {
@@ -590,7 +571,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.895894+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.562930+00:00",
       "source": "Deal4Real"
     },
     {
@@ -609,7 +590,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.269290+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.690879+00:00",
       "source": "Deal4Real"
     },
     {
@@ -628,7 +609,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.579082+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.860135+00:00",
       "source": "Deal4Real"
     },
     {
@@ -647,45 +628,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.432438+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0DXPFC5F6",
-      "title": "ELEGOO PLA Basic Refill 3D Printer Filament 1.75mm Black 1KG",
-      "url": "https://www.amazon.com/dp/B0DXPFC5F6",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DXPFC5F6.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 11.0,
-      "priceIls": 37.0,
-      "priceDisplay": "$11 · ₪37",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.226330+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0CQXF4695",
-      "title": "3DHoJor PLA Filament 1.75mm 3D Printing Filament PLA Lite 1kg Cardboard Spool (2.2lbs), Fit Most FDM 3D Printer,Dimensional Accuracy +/- 0.03 mm,Vacuum Packaging-Natural",
-      "url": "https://www.amazon.com/dp/B0CQXF4695",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0CQXF4695.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 11.0,
-      "priceIls": 37.0,
-      "priceDisplay": "$11 · ₪37",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.416060+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.284977+00:00",
       "source": "Deal4Real"
     },
     {
@@ -704,7 +647,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.552376+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.178521+00:00",
       "source": "Deal4Real"
     },
     {
@@ -723,7 +666,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.889799+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.354101+00:00",
       "source": "Deal4Real"
     },
     {
@@ -742,7 +685,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.085970+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.454101+00:00",
       "source": "Deal4Real"
     },
     {
@@ -761,7 +704,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.449770+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.654909+00:00",
       "source": "Deal4Real"
     },
     {
@@ -780,7 +723,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.561398+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.714766+00:00",
       "source": "Deal4Real"
     },
     {
@@ -799,7 +742,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.589346+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.729174+00:00",
       "source": "Deal4Real"
     },
     {
@@ -818,7 +761,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.729614+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.816554+00:00",
       "source": "Deal4Real"
     },
     {
@@ -837,7 +780,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.757504+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.831037+00:00",
       "source": "Deal4Real"
     },
     {
@@ -856,7 +799,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.349936+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.101051+00:00",
       "source": "Deal4Real"
     },
     {
@@ -875,7 +818,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.297341+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.255670+00:00",
       "source": "Deal4Real"
     },
     {
@@ -894,7 +837,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.182347+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.694602+00:00",
       "source": "Deal4Real"
     },
     {
@@ -913,7 +856,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.267014+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.751534+00:00",
       "source": "Deal4Real"
     },
     {
@@ -932,7 +875,45 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.440639+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.823873+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0FND4XPBB",
+      "title": "OVERTURE High Speed Refill PETG 1.75mm Filament, 1kg White",
+      "url": "https://www.amazon.com/dp/B0FND4XPBB",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FND4XPBB.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 12.0,
+      "priceIls": 40.0,
+      "priceDisplay": "$12 · ₪40",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:31.867047+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0DZGGTCTC",
+      "title": "Pre-Dried PETG Pro Filament 1.75mm, High-Speed, Matte, 1kg, White",
+      "url": "https://www.amazon.com/dp/B0DZGGTCTC",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DZGGTCTC.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 12.0,
+      "priceIls": 41.0,
+      "priceDisplay": "$12 · ₪41",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:32.010208+00:00",
       "source": "Deal4Real"
     },
     {
@@ -951,7 +932,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.063258+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.125815+00:00",
       "source": "Deal4Real"
     },
     {
@@ -970,7 +951,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.148901+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.183500+00:00",
       "source": "Deal4Real"
     },
     {
@@ -989,7 +970,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.235615+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.226881+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1008,7 +989,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.264559+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.241280+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1027,7 +1008,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.466711+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.329643+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1046,7 +1027,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.551989+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.386911+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1065,7 +1046,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.608875+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.400658+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1084,7 +1065,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.694474+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.442723+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1103,7 +1084,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.838840+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.515662+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1122,7 +1103,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.867573+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.547724+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1141,7 +1122,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.039374+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.606265+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1160,7 +1141,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.240629+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.676485+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1179,7 +1160,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.354645+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.747760+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1198,26 +1179,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.382683+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.762203+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0H8Y115LL",
-      "title": "JAYO PETG Refill 3D Printer Filament 1.75mm 1.1kg, Clear",
-      "url": "https://www.amazon.com/dp/B0H8Y115LL",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H8Y115LL.01.LZZZZZZZ.jpg",
+      "asin": "B0BM7WZPXJ",
+      "title": "ELEGOO PLA Plus 3D Printer Filament 1.75mm White 1KG, Tougher & Stronger",
+      "url": "https://www.amazon.com/dp/B0BM7WZPXJ",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0BM7WZPXJ.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
-      "material": "PETG",
+      "material": "PLA+",
       "price": 12.0,
-      "priceIls": 41.0,
-      "priceDisplay": "$12 · ₪41",
+      "priceIls": 40.0,
+      "priceDisplay": "$12 · ₪40",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.918937+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.995828+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1236,7 +1217,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.253446+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.039778+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1255,7 +1236,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.388834+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.101591+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1274,26 +1255,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.860589+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GHD3N34V",
-      "title": "IEMAI Silk PLA+ Filament 1.75mm, Silk Rainbow, 1KG",
-      "url": "https://www.amazon.com/dp/B0GHD3N34V",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GHD3N34V.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA+",
-      "price": 12.0,
-      "priceIls": 40.0,
-      "priceDisplay": "$12 · ₪40",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.946456+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.339466+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1312,7 +1274,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.197855+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.512012+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1331,7 +1293,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.363593+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.611419+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1350,7 +1312,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.505325+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.684825+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1369,7 +1331,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.701849+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.802054+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1388,7 +1350,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.785329+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.847188+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1407,7 +1369,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.925735+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.925192+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1426,7 +1388,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.982710+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.956190+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1445,14 +1407,14 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.124362+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.001405+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0BLGF38PF",
-      "title": "Creality PLA 3D Printer Filament, White, 1‑Pack, 1KG Total",
-      "url": "https://www.amazon.com/dp/B0BLGF38PF",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0BLGF38PF.01.LZZZZZZZ.jpg",
+      "asin": "B0FND4F3WQ",
+      "title": "PLA Matte 3D Printer Filament 1.75mm 1Kg Spool (2.2 lbs)",
+      "url": "https://www.amazon.com/dp/B0FND4F3WQ",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FND4F3WQ.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
       "material": "PLA",
       "price": 12.0,
@@ -1464,7 +1426,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.321402+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.200868+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1483,7 +1445,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.824904+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.386021+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1502,7 +1464,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.538489+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.762151+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1521,26 +1483,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.565138+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.776455+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0FL6R1C35",
-      "title": "TPU 95A Filament 1.75mm Black 1kg - Flexible 3D Printer Filament",
-      "url": "https://www.amazon.com/dp/B0FL6R1C35",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FL6R1C35.01.LZZZZZZZ.jpg",
+      "asin": "B0GMH9KRYP",
+      "title": "JAYO ABS 3D Printer Filament 1.75mm Black, 1kg Spool",
+      "url": "https://www.amazon.com/dp/B0GMH9KRYP",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GMH9KRYP.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
-      "material": "TPU",
-      "price": 13.0,
-      "priceIls": 44.0,
-      "priceDisplay": "$13 · ₪44",
+      "material": "ABS",
+      "price": 12.0,
+      "priceIls": 40.0,
+      "priceDisplay": "$12 · ₪40",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.235644+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.012116+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1559,26 +1521,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.024563+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0D4Q1221L",
-      "title": "Official Creality PETG 3D Printer Filament 1.75mm 1KG (2.2lbs), Digital Blue",
-      "url": "https://www.amazon.com/dp/B0D4Q1221L",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0D4Q1221L.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 13.0,
-      "priceIls": 42.0,
-      "priceDisplay": "$13 · ₪42",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.238913+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.135580+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1597,7 +1540,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.723725+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.981815+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1616,7 +1559,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.752149+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.996009+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1635,7 +1578,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.921314+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.067367+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1654,7 +1597,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.293566+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.255622+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1673,26 +1616,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.352013+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0D8J2MDMQ",
-      "title": "CCTREE 3D Printer PETG Filament 1.75mm, 1KG Cardboard Spool (2.2 lbs), Grey",
-      "url": "https://www.amazon.com/dp/B0D8J2MDMQ",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0D8J2MDMQ.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 13.0,
-      "priceIls": 43.0,
-      "priceDisplay": "$13 · ₪43",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.380953+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.285043+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1711,26 +1635,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.409598+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0H6JBPNSL",
-      "title": "KOSEN PETG Filament,3D Printer Filament,Neatly Wound,Exceptional Layer Adhesion & High Toughness,Dimensional Accuracy +/- 0.02 mm,Fit Most FDM 3D Printers,1kg(2.2Lbs) Spool,(Gray)",
-      "url": "https://www.amazon.com/dp/B0H6JBPNSL",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H6JBPNSL.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 13.0,
-      "priceIls": 43.0,
-      "priceDisplay": "$13 · ₪43",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.580339+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.300201+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1749,7 +1654,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.637325+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.414421+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1768,7 +1673,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.665730+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.428840+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1787,7 +1692,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.723677+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.457243+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1806,7 +1711,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.781178+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.485146+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1825,7 +1730,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.155070+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.648174+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1844,7 +1749,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.297688+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.705467+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1863,7 +1768,45 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.522414+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.817776+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H2W3PNYR",
+      "title": "PETG Filament 1.75mm White,1kg Spool-Dimension Accuracy +/- 0.02mm",
+      "url": "https://www.amazon.com/dp/B0H2W3PNYR",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H2W3PNYR.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 13.0,
+      "priceIls": 42.0,
+      "priceDisplay": "$13 · ₪42",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:32.832047+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H45RNPGC",
+      "title": "Orange PETG Filament, 3D Printer Filament 1.75mm 1KG (2.2lbs)",
+      "url": "https://www.amazon.com/dp/B0H45RNPGC",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H45RNPGC.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 13.0,
+      "priceIls": 43.0,
+      "priceDisplay": "$13 · ₪43",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:32.957737+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1882,7 +1825,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.805930+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.971600+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1901,7 +1844,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.834186+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.985784+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1920,7 +1863,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.172013+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.010355+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1939,7 +1882,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.199206+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.024987+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1958,26 +1901,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.334588+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0FD9NDDTW",
-      "title": "Silver Silk PLA Filament 1.75mm +/-0.03mm 3D Printer 1kg",
-      "url": "https://www.amazon.com/dp/B0FD9NDDTW",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FD9NDDTW.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 13.0,
-      "priceIls": 43.0,
-      "priceDisplay": "$13 · ₪43",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.471007+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.069887+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1996,7 +1920,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.579390+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.194061+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2015,7 +1939,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.774066+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.296825+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2034,7 +1958,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.802658+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.311018+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2053,7 +1977,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.974234+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.382406+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2072,7 +1996,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.225004+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.526445+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2091,7 +2015,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.308590+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.583393+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2110,7 +2034,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.336304+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.597440+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2129,7 +2053,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.391478+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.625770+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2148,7 +2072,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.673508+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.787569+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2167,45 +2091,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.813336+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0DWJPXYZC",
-      "title": "PLA Filament 1.75mm Pink 1KG Perfectly Wound Accuracy +/-0.02mm PLA Basic 3D Printer Filament",
-      "url": "https://www.amazon.com/dp/B0DWJPXYZC",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DWJPXYZC.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 13.0,
-      "priceIls": 43.0,
-      "priceDisplay": "$13 · ₪43",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.010973+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GGH23FP7",
-      "title": "Sovol 3D Printer Matte Multicolor Gradient Rainbow PLA 1kg, Matte Sea Salt",
-      "url": "https://www.amazon.com/dp/B0GGH23FP7",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GGH23FP7.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 13.0,
-      "priceIls": 44.0,
-      "priceDisplay": "$13 · ₪44",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.039196+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.863192+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2224,7 +2110,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.208663+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.043957+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2243,7 +2129,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.435660+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.130097+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2262,7 +2148,45 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.493106+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.144113+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GGH23FP7",
+      "title": "Sovol 3D Printer Matte Multicolor Gradient Rainbow PLA 1kg, Matte Sea Salt",
+      "url": "https://www.amazon.com/dp/B0GGH23FP7",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GGH23FP7.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 13.0,
+      "priceIls": 44.0,
+      "priceDisplay": "$13 · ₪44",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:36.245097+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0D923Q2BS",
+      "title": "Official Creality Hyper PETG Filament 1.75mm Christmas Gift, High Speed 600mm/s 3D Printer Filament PETG, 1kg(2.2lbs)/Spool, Dimensional Accuracy ± 0.05 mm",
+      "url": "https://www.amazon.com/dp/B0D923Q2BS",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0D923Q2BS.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 14.0,
+      "priceIls": 48.0,
+      "priceDisplay": "$14 · ₪48",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:31.708728+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2281,7 +2205,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.210494+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.722920+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2300,7 +2224,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.295240+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.766077+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2319,7 +2243,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.383851+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.795372+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2338,26 +2262,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.496777+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GZGYYF1W",
-      "title": "PINBALL PETG Rainbow 3D Printer Filament 1.75mm, Multicolor Transparent PETG Filament, Accuracy +/- 0.02 mm, 1kg Spool (2.2lbs), Lime Color",
-      "url": "https://www.amazon.com/dp/B0GZGYYF1W",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GZGYYF1W.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 14.0,
-      "priceIls": 48.0,
-      "priceDisplay": "$14 · ₪48",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.006187+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.852520+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2376,7 +2281,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.034574+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.111426+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2395,64 +2300,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.207127+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.212573+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0FS1FP7MF",
-      "title": "SUNLU PETG Filament 1.75mm,1kg,Transparent",
-      "url": "https://www.amazon.com/dp/B0FS1FP7MF",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FS1FP7MF.01.LZZZZZZZ.jpg",
+      "asin": "B0G8YXBK7V",
+      "title": "GEEETECH PETG Filament 1.75mm Clear Red, 1kg Spool 3D Printer Filament",
+      "url": "https://www.amazon.com/dp/B0G8YXBK7V",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0G8YXBK7V.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
       "material": "PETG",
       "price": 14.0,
-      "priceIls": 47.0,
-      "priceDisplay": "$14 · ₪47",
+      "priceIls": 48.0,
+      "priceDisplay": "$14 · ₪48",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.983037+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0FS1BFSPD",
-      "title": "SUNLU PETG Filament 1.75mm,1kg,Coffee Brown",
-      "url": "https://www.amazon.com/dp/B0FS1BFSPD",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FS1BFSPD.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 14.0,
-      "priceIls": 47.0,
-      "priceDisplay": "$14 · ₪47",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.097714+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0H2LV1VQG",
-      "title": "Geeetech Matte PETG Filament 1.75mm Black, 1kg Spool 3D Printer Filament",
-      "url": "https://www.amazon.com/dp/B0H2LV1VQG",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H2LV1VQG.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 14.0,
-      "priceIls": 45.0,
-      "priceDisplay": "$14 · ₪45",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.184090+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.358418+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2471,7 +2338,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.494144+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.804114+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2490,7 +2357,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.607146+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.874284+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2509,7 +2376,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.663239+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.902068+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2528,14 +2395,14 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.890501+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.014633+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0GWQJJPG1",
-      "title": "SUNLU PETG Filament 1.75mm,1kg,Chocolate",
-      "url": "https://www.amazon.com/dp/B0GWQJJPG1",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GWQJJPG1.01.LZZZZZZZ.jpg",
+      "asin": "B0H3K1NFBS",
+      "title": "SUNLU PETG Filament 1.75mm,1kg,Pastel Blue",
+      "url": "https://www.amazon.com/dp/B0H3K1NFBS",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H3K1NFBS.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
       "material": "PETG",
       "price": 14.0,
@@ -2547,26 +2414,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.975290+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0DBQ9QW48",
-      "title": "GratKit PETG Filament 1.75mm 1KG, High Toughness, PETG Green",
-      "url": "https://www.amazon.com/dp/B0DBQ9QW48",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DBQ9QW48.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 14.0,
-      "priceIls": 47.0,
-      "priceDisplay": "$14 · ₪47",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.003328+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.028915+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2585,7 +2433,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.031746+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.058016+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2604,7 +2452,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.116832+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.103451+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GWQJJPG1",
+      "title": "SUNLU PETG Filament 1.75mm,1kg,Chocolate",
+      "url": "https://www.amazon.com/dp/B0GWQJJPG1",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GWQJJPG1.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 14.0,
+      "priceIls": 47.0,
+      "priceDisplay": "$14 · ₪47",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.118341+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2623,7 +2490,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.117176+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.981196+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2642,26 +2509,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.280346+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0F1XZXCDL",
-      "title": "kexcelled Real Wood PLA Filament 1.75 mm, Real Natural Wood Fiber PLA 3D Printer Filament, High Speed Printing, Dimensional Accuracy +/- 0.03 mm, 1 kg Spool (2.2 lbs)",
-      "url": "https://www.amazon.com/dp/B0F1XZXCDL",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0F1XZXCDL.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "WOOD",
-      "price": 14.0,
-      "priceIls": 47.0,
-      "priceDisplay": "$14 · ₪47",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.307650+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.054454+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2680,7 +2528,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.361724+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.085634+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2699,7 +2547,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.443507+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.117318+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2718,7 +2566,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.497841+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.147792+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2737,7 +2585,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.606545+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.209703+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2756,7 +2604,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.689945+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.253533+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2775,7 +2623,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.745418+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.282100+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2794,7 +2642,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.831509+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.325272+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2813,7 +2661,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.918265+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.368339+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H5W9LL9P",
+      "title": "Sovol 3D Printer Matte PLA Filament 1.75mm 1KG (2.2lbs), Pumpkin Orange",
+      "url": "https://www.amazon.com/dp/B0H5W9LL9P",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H5W9LL9P.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 14.0,
+      "priceIls": 45.0,
+      "priceDisplay": "$14 · ₪45",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:35.396536+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2832,7 +2699,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.029824+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.425454+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2851,7 +2718,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.113473+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.468875+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2870,7 +2737,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.141687+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.483278+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2889,7 +2756,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.169744+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.497726+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2908,7 +2775,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.253105+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.540707+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GX9RV623",
+      "title": "Silk Tri Color 3D Printer Filament 1.75mm, Triple Color Change by Angle, Silk Shiny PLA Filament Red-Blue-Green, 1kg Spool (2.2lbs)",
+      "url": "https://www.amazon.com/dp/B0GX9RV623",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GX9RV623.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 14.0,
+      "priceIls": 46.0,
+      "priceDisplay": "$14 · ₪46",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:35.554825+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2927,7 +2813,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.477543+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.669808+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2946,7 +2832,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.533507+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.699883+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2965,26 +2851,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.645264+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0FXC9DYW8",
-      "title": "FILL-3D Chocolate Brown PLA Filament Refill 1.75mm 1kg, No Spool Coil",
-      "url": "https://www.amazon.com/dp/B0FXC9DYW8",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FXC9DYW8.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 14.0,
-      "priceIls": 47.0,
-      "priceDisplay": "$14 · ₪47",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.841436+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.773200+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3003,7 +2870,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.869469+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.894494+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3022,7 +2889,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.897162+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.909912+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3041,7 +2908,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:38.954383+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.940627+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3060,7 +2927,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.067168+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.971502+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3079,7 +2946,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.096058+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.986530+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3098,7 +2965,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.152556+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.015651+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3117,7 +2984,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.180722+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.029858+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3136,7 +3003,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.236787+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.058637+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3155,26 +3022,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.265128+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GYRD9F2C",
-      "title": "Super White PLA+ Filament 1kg 1.75mm 3D Printer Filament accuracy+/- 0.02mm",
-      "url": "https://www.amazon.com/dp/B0GYRD9F2C",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GYRD9F2C.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA+",
-      "price": 14.0,
-      "priceIls": 47.0,
-      "priceDisplay": "$14 · ₪47",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.293249+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.073002+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3193,45 +3041,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.377852+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0H6JV7WVS",
-      "title": "Gratkit PLA Plus 3D Printer Filament 1.75mm, Tougher PLA+ Turquoise Green",
-      "url": "https://www.amazon.com/dp/B0H6JV7WVS",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H6JV7WVS.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA+",
-      "price": 14.0,
-      "priceIls": 47.0,
-      "priceDisplay": "$14 · ₪47",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.405795+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GHCMSXM7",
-      "title": "IEMAI PLA Filament 1.75mm, Blue, 1kg (2.2lbs)",
-      "url": "https://www.amazon.com/dp/B0GHCMSXM7",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GHCMSXM7.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 14.0,
-      "priceIls": 48.0,
-      "priceDisplay": "$14 · ₪48",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.465262+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.115798+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3250,7 +3060,45 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.521698+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.158262+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GH9Z81RY",
+      "title": "IEMAI PLA Filament 1.75mm, Red, 1kg (2.2lbs)",
+      "url": "https://www.amazon.com/dp/B0GH9Z81RY",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GH9Z81RY.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 14.0,
+      "priceIls": 48.0,
+      "priceDisplay": "$14 · ₪48",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:36.172383+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0DYPM3M5J",
+      "title": "Silk Silver PLA Filament 1.75mm, 1kg (2.2lbs) Spool – 3D Printer PLA Filament Bundle, Shiny Glossy Finish, ±0.03mm, Vacuum-Sealed, Fits Most FDM Printers",
+      "url": "https://www.amazon.com/dp/B0DYPM3M5J",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DYPM3M5J.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 14.0,
+      "priceIls": 48.0,
+      "priceDisplay": "$14 · ₪48",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:36.214959+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3269,7 +3117,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.685578+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.316033+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3288,7 +3136,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.713034+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.329748+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3307,7 +3155,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.043933+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.521364+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3326,26 +3174,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.399744+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GY1HMW2G",
-      "title": "Flexible Soft 95A (42D) TPU Filament 1.75mm, Red 1kg",
-      "url": "https://www.amazon.com/dp/B0GY1HMW2G",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GY1HMW2G.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "TPU",
-      "price": 15.0,
-      "priceIls": 50.0,
-      "priceDisplay": "$15 · ₪50",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.915178+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.705162+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3364,7 +3193,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.969831+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.109044+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3383,7 +3212,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.488783+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.350530+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3402,7 +3231,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.468737+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.838160+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3421,7 +3250,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.553670+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.895852+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3440,7 +3269,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.837095+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.024577+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3459,7 +3288,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.977572+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.096701+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3478,7 +3307,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.120382+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.168875+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3497,7 +3326,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.177786+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.198236+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3516,7 +3345,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.068483+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.620158+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3535,7 +3364,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.126435+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.634239+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3554,7 +3383,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.410168+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.776498+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3573,26 +3402,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.550668+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0FG3GVT8G",
-      "title": "Polymaker PETG Filament 1.75mm, 1KG, Red",
-      "url": "https://www.amazon.com/dp/B0FG3GVT8G",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FG3GVT8G.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 15.0,
-      "priceIls": 50.0,
-      "priceDisplay": "$15 · ₪50",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.721682+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.846017+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3611,7 +3421,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.862608+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.000199+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0DBQ9QW48",
+      "title": "GratKit PETG Filament 1.75mm 1KG, High Toughness, PETG Green",
+      "url": "https://www.amazon.com/dp/B0DBQ9QW48",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DBQ9QW48.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 15.0,
+      "priceIls": 50.0,
+      "priceDisplay": "$15 · ₪50",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.043429+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3630,7 +3459,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.885074+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.510796+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3649,7 +3478,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.940556+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.539898+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3668,7 +3497,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.081091+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.629077+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3687,7 +3516,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.614161+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.912850+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3706,7 +3535,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.008132+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.157018+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3725,7 +3554,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.181261+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.262992+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H6HTGWNN",
+      "title": "KOSEN Silk Filament PLA 1.75mm Clog-Free Siky 3D Printer Filament, 1kg Spool (2.2lbs), Smooth Silky Surface,Dimensional Accuracy +/- 0.02 mm, Fit Most FDM Printer (Gloss Black)",
+      "url": "https://www.amazon.com/dp/B0H6HTGWNN",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H6HTGWNN.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 15.0,
+      "priceIls": 49.0,
+      "priceDisplay": "$15 · ₪49",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:35.758569+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3744,7 +3592,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.769352+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.358109+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3763,7 +3611,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.852481+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.400866+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3782,7 +3630,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.989064+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.493161+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3801,26 +3649,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.016342+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GMH9KRYP",
-      "title": "JAYO ABS 3D Printer Filament 1.75mm Black, 1kg Spool",
-      "url": "https://www.amazon.com/dp/B0GMH9KRYP",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GMH9KRYP.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "ABS",
-      "price": 15.0,
-      "priceIls": 50.0,
-      "priceDisplay": "$15 · ₪50",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.975935+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.506872+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3839,7 +3668,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.003338+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.025372+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3858,7 +3687,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.112686+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.080358+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3877,7 +3706,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.251459+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.149934+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3896,7 +3725,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.533733+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.893726+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3915,7 +3744,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.587955+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.920587+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3934,7 +3763,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.642365+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.947055+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3953,7 +3782,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.669350+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.960552+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3972,7 +3801,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.942627+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.095886+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3991,7 +3820,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.161402+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.188532+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4010,7 +3839,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.434828+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.323379+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4029,7 +3858,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.569124+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.390595+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4048,7 +3877,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.650992+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.430361+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4067,26 +3896,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.789938+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0DG8GCN9V",
-      "title": "Geeetech TPU Filament 1.75mm Pink, 0.5KG Spool 3D Printer Filament",
-      "url": "https://www.amazon.com/dp/B0DG8GCN9V",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DG8GCN9V.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "TPU",
-      "price": 16.0,
-      "priceIls": 53.0,
-      "priceDisplay": "$16 · ₪53",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.845576+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.498245+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4105,7 +3915,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.069484+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.637702+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4124,7 +3934,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.153612+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.680147+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4143,45 +3953,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.494837+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0D4QD8T2R",
-      "title": "Official PETG 3D Printer Filament 1.75mm 1KG (2.2lbs), High Precision Strong Toughness, Odorless Better Flow Moistureproof 3D Printing Ender Filament(Purple)",
-      "url": "https://www.amazon.com/dp/B0D4QD8T2R",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0D4QD8T2R.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 16.0,
-      "priceIls": 53.0,
-      "priceDisplay": "$16 · ₪53",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.924841+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0H85S7HLY",
-      "title": "SUNLU PETG 2.0 Filament, 3D Printer Filament, Sunny Orange, 1KG",
-      "url": "https://www.amazon.com/dp/B0H85S7HLY",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H85S7HLY.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 16.0,
-      "priceIls": 53.0,
-      "priceDisplay": "$16 · ₪53",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.466378+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.344195+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4200,7 +3972,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.635221+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.888318+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4219,7 +3991,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.693593+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.916049+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4238,16 +4010,16 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.777847+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.943762+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0HFN4LN9D",
-      "title": "Creality PETG Filament Refill, 3D Printer Filament 1.75mm 1KG,Orange",
-      "url": "https://www.amazon.com/dp/B0HFN4LN9D",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0HFN4LN9D.01.LZZZZZZZ.jpg",
+      "asin": "B0GYRD9F2C",
+      "title": "Super White PLA+ Filament 1kg 1.75mm 3D Printer Filament accuracy+/- 0.02mm",
+      "url": "https://www.amazon.com/dp/B0GYRD9F2C",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GYRD9F2C.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
-      "material": "PETG",
+      "material": "PLA+",
       "price": 16.0,
       "priceIls": 53.0,
       "priceDisplay": "$16 · ₪53",
@@ -4257,26 +4029,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.947256+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0F1FQSXFN",
-      "title": "ABS Filament Low Odor ABS+ 3D Printing Transparent Blue 1.75mm 1kg",
-      "url": "https://www.amazon.com/dp/B0F1FQSXFN",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0F1FQSXFN.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "ABS",
-      "price": 16.0,
-      "priceIls": 53.0,
-      "priceDisplay": "$16 · ₪53",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.576986+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.087002+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4295,7 +4048,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.631389+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.288661+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4314,26 +4067,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.658348+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B09DKS7TFT",
-      "title": "Polymaker ABS Filament Orange 1KG 1.75mm, Heat Resistant, Strength",
-      "url": "https://www.amazon.com/dp/B09DKS7TFT",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B09DKS7TFT.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "ABS",
-      "price": 16.0,
-      "priceIls": 53.0,
-      "priceDisplay": "$16 · ₪53",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.457263+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.302328+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4352,7 +4086,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.812735+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.918082+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4371,7 +4105,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.307059+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.179671+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0CG13CP4P",
+      "title": "TPU Filament 1.75mm Black 1Kg Spool 95A Flexible Soft 3D Printer Filament Consistent Diameter +/-0.03mm in Vacuum Package",
+      "url": "https://www.amazon.com/dp/B0CG13CP4P",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0CG13CP4P.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "TPU",
+      "price": 17.0,
+      "priceIls": 57.0,
+      "priceDisplay": "$17 · ₪57",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:30.612199+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4390,7 +4143,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:28.988683+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.626977+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0FL6R1C35",
+      "title": "TPU 95A Filament 1.75mm Black 1kg - Flexible 3D Printer Filament",
+      "url": "https://www.amazon.com/dp/B0FL6R1C35",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FL6R1C35.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "TPU",
+      "price": 17.0,
+      "priceIls": 57.0,
+      "priceDisplay": "$17 · ₪57",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:30.756144+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4409,7 +4181,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.262653+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.771061+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4428,7 +4200,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.371631+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.825030+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0FCWGJBNK",
+      "title": "Sovol 3D Printer TPU Filament, 95A Soft Flexible Material, Clear Rose Red",
+      "url": "https://www.amazon.com/dp/B0FCWGJBNK",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FCWGJBNK.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "TPU",
+      "price": 17.0,
+      "priceIls": 57.0,
+      "priceDisplay": "$17 · ₪57",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:31.014858+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4447,7 +4238,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.380939+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.296090+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4466,7 +4257,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.013108+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.609656+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4485,26 +4276,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.609977+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0DSC4PCMY",
-      "title": "Metal Wine Red PETG 1.75mm 1kg Shiny Smooth Metallic 3D Filament FDM AMS",
-      "url": "https://www.amazon.com/dp/B0DSC4PCMY",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DSC4PCMY.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 17.0,
-      "priceIls": 56.0,
-      "priceDisplay": "$17 · ₪56",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.780390+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.924706+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4523,14 +4295,14 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.892803+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.052894+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0H87FH2XQ",
-      "title": "Jade White PETG Matte Filament 1.75 mm 1KG, 1x LED Lamp Kit 001",
-      "url": "https://www.amazon.com/dp/B0H87FH2XQ",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H87FH2XQ.01.LZZZZZZZ.jpg",
+      "asin": "B0H2LV1VQG",
+      "title": "Geeetech Matte PETG Filament 1.75mm Black, 1kg Spool 3D Printer Filament",
+      "url": "https://www.amazon.com/dp/B0H2LV1VQG",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H2LV1VQG.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
       "material": "PETG",
       "price": 17.0,
@@ -4542,7 +4314,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.953642+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.662567+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4561,7 +4333,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.749669+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.929975+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4580,7 +4352,64 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.088743+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.087940+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0FQHWYMT8",
+      "title": "SUNLU 250g Rainbow PLA 3D Printer Filament Bundle Multicolor, 1kg in Total",
+      "url": "https://www.amazon.com/dp/B0FQHWYMT8",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FQHWYMT8.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 17.0,
+      "priceIls": 57.0,
+      "priceDisplay": "$17 · ₪57",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.584808+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0CBPX65SY",
+      "title": "ZIRO Matte 3-in-1 Colors PLA Filament 1.75mm, Coextrusion 1kg, Rosy Cloud",
+      "url": "https://www.amazon.com/dp/B0CBPX65SY",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0CBPX65SY.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 17.0,
+      "priceIls": 58.0,
+      "priceDisplay": "$17 · ₪58",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.974268+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0FXC9DYW8",
+      "title": "FILL-3D Chocolate Brown PLA Filament Refill 1.75mm 1kg, No Spool Coil",
+      "url": "https://www.amazon.com/dp/B0FXC9DYW8",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FXC9DYW8.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 17.0,
+      "priceIls": 57.0,
+      "priceDisplay": "$17 · ₪57",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:35.878858+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4599,7 +4428,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.140199+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.093897+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4618,7 +4447,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.334632+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.194131+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4637,7 +4466,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.316505+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.798547+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4656,26 +4485,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.051933+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0DWJMY7JJ",
-      "title": "JAYO TPU 95A 3D Printer Filament 1.75mm, 1kg Reusable Spool, Black",
-      "url": "https://www.amazon.com/dp/B0DWJMY7JJ",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DWJMY7JJ.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "TPU",
-      "price": 18.0,
-      "priceIls": 59.0,
-      "priceDisplay": "$18 · ₪59",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.188379+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.148464+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4694,7 +4504,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.706314+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.457379+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4713,7 +4523,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.734275+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.470683+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4732,7 +4542,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.985302+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.595442+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4751,7 +4561,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.352552+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.780984+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4770,26 +4580,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.412340+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0DBLKBSBB",
-      "title": "iBOSS PETG Filament 1.75mm Light Gray, 3D Printing Filament 1kg Spool(2.2lbs), 3D Filament 1.75mm Dimensional Accuracy +/- 0.02mm Non Tangling Non Clogging Non Stringing,Print with Most 3D Printers",
-      "url": "https://www.amazon.com/dp/B0DBLKBSBB",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DBLKBSBB.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 18.0,
-      "priceIls": 60.0,
-      "priceDisplay": "$18 · ₪60",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.808686+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.809621+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4808,7 +4599,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:32.523316+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.372942+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GT4G9LYK",
+      "title": "Conjure PETG Filament 1.75mm 1KG 3D Printer Filament, Ultra-Low Stringing, Strong Toughness & Excellent Layer Adhesion, Dimensional Accuracy +/- 0.02mm, Fit Most FDM Printers (PETG-Army Green)",
+      "url": "https://www.amazon.com/dp/B0GT4G9LYK",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GT4G9LYK.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 18.0,
+      "priceIls": 60.0,
+      "priceDisplay": "$18 · ₪60",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:32.530935+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4827,7 +4637,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:33.326216+00:00",
+      "verifiedAt": "2026-11-30T08:12:32.719841+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0HFM6CND8",
+      "title": "Moisture-Resistant PETG Filament 1.75mm Transparent,1KG",
+      "url": "https://www.amazon.com/dp/B0HFM6CND8",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0HFM6CND8.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 18.0,
+      "priceIls": 60.0,
+      "priceDisplay": "$18 · ₪60",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:32.733822+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4846,7 +4675,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.060188+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.072786+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4865,14 +4694,14 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.109174+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.643735+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0D6G2P4FD",
-      "title": "Creality Rapid PLA 3D Printer Filament, Orange, 1‑Pack, 1KG Total",
-      "url": "https://www.amazon.com/dp/B0D6G2P4FD",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0D6G2P4FD.01.LZZZZZZZ.jpg",
+      "asin": "B0FD9NDDTW",
+      "title": "Silver Silk PLA Filament 1.75mm +/-0.03mm 3D Printer 1kg",
+      "url": "https://www.amazon.com/dp/B0FD9NDDTW",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FD9NDDTW.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
       "material": "PLA",
       "price": 18.0,
@@ -4884,7 +4713,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.144606+00:00",
+      "verifiedAt": "2026-11-30T08:12:35.132606+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4903,7 +4732,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.043652+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.655710+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4922,7 +4751,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.099460+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.684003+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4941,7 +4770,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.208235+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.740910+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0DZHK1RFG",
+      "title": "Pre-Dried TPU Filament 1.75mm, TPU 95A, 1KG, White",
+      "url": "https://www.amazon.com/dp/B0DZHK1RFG",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DZHK1RFG.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "TPU",
+      "price": 19.0,
+      "priceIls": 62.0,
+      "priceDisplay": "$19 · ₪62",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:31.082723+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4960,7 +4808,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.270137+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.242230+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4979,7 +4827,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.596387+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.403902+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4998,7 +4846,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.097515+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.651825+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H87FH2XQ",
+      "title": "Jade White PETG Matte Filament 1.75 mm 1KG, 1x LED Lamp Kit 001",
+      "url": "https://www.amazon.com/dp/B0H87FH2XQ",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H87FH2XQ.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 19.0,
+      "priceIls": 63.0,
+      "priceDisplay": "$19 · ₪63",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:32.577391+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5017,7 +4884,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.688809+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.398517+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5036,7 +4903,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.717109+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.412476+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0DXT5B9C2",
+      "title": "FLASHFORGE Silk Tri-Color PLA Filament 1.75mm, Coextrusion Black Gold Purple Triple Color Rainbow 3D Printer Filament, Enchanting Silk Finish with 360° Multicolor Shifting Color Effect",
+      "url": "https://www.amazon.com/dp/B0DXT5B9C2",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DXT5B9C2.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 19.0,
+      "priceIls": 62.0,
+      "priceDisplay": "$19 · ₪62",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.495875+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5055,7 +4941,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.867541+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.083520+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5074,26 +4960,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.297516+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0DBPP4MCF",
-      "title": "iSANMATE Matte Tri Colors PLA Filament 1.75mm, 3-in-1 Color Rainbow Filament, Coextrusion 3D Filament, Rapid Magic Color Change Filament 1.75mm, Dimensional Accuracy +/- 0.03 mm,Fluorite 1KG/Spool",
-      "url": "https://www.amazon.com/dp/B0DBPP4MCF",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DBPP4MCF.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 19.0,
-      "priceIls": 63.0,
-      "priceDisplay": "$19 · ₪63",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": false,
-      "shippingKnown": false,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.667572+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.340189+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5112,7 +4979,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.208552+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.606368+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5131,7 +4998,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.031034+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.038781+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5150,7 +5017,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.480176+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.867289+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5169,7 +5036,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.107082+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.174898+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5188,7 +5055,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.215473+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.215069+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5207,7 +5074,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.324072+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.269141+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5226,7 +5093,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.929802+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.553224+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5245,26 +5112,45 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.957447+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.581519+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0DQTXWJB7",
-      "title": "PETG Filament 1.75mm, Ultra Tough, Heat Optimized, Odorless, 2kg(4.4lbs) SUNLU PETG Bundle 3D Printer Filament, Dimensional Accuracy +/- 0.02mm, Red+Blue",
-      "url": "https://www.amazon.com/dp/B0DQTXWJB7",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DQTXWJB7.01.LZZZZZZZ.jpg",
+      "asin": "B0HC7FNT61",
+      "title": "ELEGOO PLA Basic 3D Printer Filament Bundle 1.75mm 250g Spool, 4 Pack",
+      "url": "https://www.amazon.com/dp/B0HC7FNT61",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0HC7FNT61.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
-      "material": "PETG",
+      "material": "PLA",
+      "price": 20.0,
+      "priceIls": 68.0,
+      "priceDisplay": "$20 · ₪68",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.523374+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0F1FQSXFN",
+      "title": "ABS Filament Low Odor ABS+ 3D Printing Transparent Blue 1.75mm 1kg",
+      "url": "https://www.amazon.com/dp/B0F1FQSXFN",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0F1FQSXFN.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "ABS",
       "price": 20.0,
       "priceIls": 66.0,
       "priceDisplay": "$20 · ₪66",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
-      "freeShipping": false,
-      "shippingKnown": false,
+      "freeShipping": true,
+      "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.696053+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.259715+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5275,15 +5161,15 @@
       "marketplace": "www.amazon.com",
       "material": "ABS",
       "price": 20.0,
-      "priceIls": 68.0,
-      "priceDisplay": "$20 · ₪68",
+      "priceIls": 67.0,
+      "priceDisplay": "$20 · ₪67",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.372355+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.691107+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5302,7 +5188,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.729297+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.861652+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5321,7 +5207,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.072072+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.669953+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5340,26 +5226,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.181175+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GS9FLZ16",
-      "title": "3D Printer TPU Filament 1.75mm White,85A 3D Printing Filament High Speed Flexible(up to 90mm/s) High Hardness & Resilience TPU Filament 1kg (2.2lbs) TPU for Bambu Lab 3D Printer,AMS,AMS Lite",
-      "url": "https://www.amazon.com/dp/B0GS9FLZ16",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GS9FLZ16.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "TPU",
-      "price": 21.0,
-      "priceIls": 70.0,
-      "priceDisplay": "$21 · ₪70",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.750850+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.726148+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5378,7 +5245,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.777988+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.001119+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5397,7 +5264,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.833826+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.041814+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5416,7 +5283,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.861499+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.055563+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5435,26 +5302,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.372438+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GSBCSZ83",
-      "title": "Glow in The Dark PLA+3D Printer Filament, PLA+Filament 1.75 mm, Stronger Lighting Effect, Glow Filament Multicolor for Most 3D Printers, 4 Spools 250g Each - Green, Blue, Blue-Green, Rainbow",
-      "url": "https://www.amazon.com/dp/B0GSBCSZ83",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GSBCSZ83.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA+",
-      "price": 21.0,
-      "priceIls": 69.0,
-      "priceDisplay": "$21 · ₪69",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.642419+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.256563+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5473,7 +5321,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.979358+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.142248+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5492,7 +5340,26 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.837999+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.633246+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0C6XDTHYN",
+      "title": "ELEGOO Rapid PLA Plus High Speed Filament Bundle 1.75mm Black/White 2KG",
+      "url": "https://www.amazon.com/dp/B0C6XDTHYN",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0C6XDTHYN.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA+",
+      "price": 21.0,
+      "priceIls": 71.0,
+      "priceDisplay": "$21 · ₪71",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.692440+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5511,7 +5378,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.126484+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.563650+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5530,7 +5397,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.427414+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.719073+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5549,7 +5416,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.673937+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.833735+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5568,7 +5435,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.701459+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.847509+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B00F9MNMAY",
+      "title": "Gizmo Dorks 1.75mm ABS 3D Printer Filament 1kg 2.2lb Spool Black",
+      "url": "https://www.amazon.com/dp/B00F9MNMAY",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B00F9MNMAY.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "ABS",
+      "price": 21.0,
+      "priceIls": 70.0,
+      "priceDisplay": "$21 · ₪70",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:36.958510+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5587,7 +5473,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.361819+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.208536+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5606,7 +5492,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.289522+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.785048+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5625,7 +5511,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.079771+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.161461+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5644,26 +5530,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.350837+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.282674+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0C6614QG1",
-      "title": "Kretrum Silk Dual Color 3D Printer Filament Bundle, 1.75 mm Color Changing PLA Bundle, 4 Spools 250g Each (Rose & Blue, Red & Gold, Violet & Green, Blue & Green)",
-      "url": "https://www.amazon.com/dp/B0C6614QG1",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0C6614QG1.01.LZZZZZZZ.jpg",
+      "asin": "B0D4Q1221L",
+      "title": "Official Creality PETG 3D Printer Filament 1.75mm 1KG (2.2lbs), Digital Blue",
+      "url": "https://www.amazon.com/dp/B0D4Q1221L",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0D4Q1221L.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
-      "material": "PLA",
+      "material": "PETG",
       "price": 22.0,
-      "priceIls": 74.0,
-      "priceDisplay": "$22 · ₪74",
+      "priceIls": 72.0,
+      "priceDisplay": "$22 · ₪72",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.344231+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.737232+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5682,7 +5568,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.547304+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.341394+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5701,7 +5587,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.530708+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.883206+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5720,7 +5606,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.639657+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.539367+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5739,7 +5625,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.961530+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.465190+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5758,7 +5644,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.154061+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.577777+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5777,7 +5663,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.290353+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.648502+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5796,7 +5682,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.484421+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.733117+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5815,7 +5701,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.756964+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.875968+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5834,7 +5720,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.839867+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.932153+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5853,7 +5739,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.867207+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.945453+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5872,7 +5758,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.894438+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.971629+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5891,7 +5777,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.223797+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.135399+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5910,7 +5796,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.126675+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.697912+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0DWJMY7JJ",
+      "title": "JAYO TPU 95A 3D Printer Filament 1.75mm, 1kg Reusable Spool, Black",
+      "url": "https://www.amazon.com/dp/B0DWJMY7JJ",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DWJMY7JJ.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "TPU",
+      "price": 23.0,
+      "priceIls": 76.0,
+      "priceDisplay": "$23 · ₪76",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:31.201746+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5929,7 +5834,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.542832+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.377447+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5948,7 +5853,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.817554+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.511957+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5967,7 +5872,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.901608+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.539472+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5986,16 +5891,16 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.041498+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.623692+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0H33HY23P",
-      "title": "AMOLEN Matte PLA 3D Printer Filament Bundle, Multicolor Gradient Rainbow PLA 1.75mm Pack, Fast Color Change 3D Printing Filament for Most FDM 3D Printer, 200g X 4 Spools",
-      "url": "https://www.amazon.com/dp/B0H33HY23P",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H33HY23P.01.LZZZZZZZ.jpg",
+      "asin": "B0H6GBC3GJ",
+      "title": "Glow in the Dark PLA+ Bundle, Red/Sky Blue/Green/Purple, 4-Pack",
+      "url": "https://www.amazon.com/dp/B0H6GBC3GJ",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H6GBC3GJ.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
-      "material": "PLA",
+      "material": "PLA+",
       "price": 23.0,
       "priceIls": 76.0,
       "priceDisplay": "$23 · ₪76",
@@ -6005,7 +5910,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.726841+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.052033+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6024,7 +5929,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.123175+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.217035+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6043,7 +5948,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.098823+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.549807+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6062,7 +5967,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.181296+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.592248+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6081,7 +5986,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.318214+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.662611+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6100,7 +6005,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.921789+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.985273+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6119,7 +6024,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.058290+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.052567+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6138,7 +6043,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.167578+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.107647+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6157,7 +6062,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.615185+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.933964+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6176,7 +6081,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.243070+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.228541+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6195,7 +6100,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.407798+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.309682+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6214,26 +6119,64 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.762103+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.484566+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0C1YZKJ9F",
-      "title": "3D Printer Filament PLA 1.75mm 5 Colors Bundle Print Filament",
-      "url": "https://www.amazon.com/dp/B0C1YZKJ9F",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0C1YZKJ9F.01.LZZZZZZZ.jpg",
+      "asin": "B0BPJKLYJ8",
+      "title": "MIKA3D 6 Spools Bicolor Dual Color 1.75mm 3D Printer Filament Bundle, 3D Printing Silk PLA, Silk Red-Gold/Red-Black/Black-Orange/Gold-Copper/Lime Green-Blue/Green-Purple, 3D Silk PLA 250g X 6 Spools",
+      "url": "https://www.amazon.com/dp/B0BPJKLYJ8",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0BPJKLYJ8.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
       "material": "PLA",
       "price": 24.0,
-      "priceIls": 81.0,
-      "priceDisplay": "$24 · ₪81",
+      "priceIls": 80.0,
+      "priceDisplay": "$24 · ₪80",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.260377+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.133815+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0BMLD2GYD",
+      "title": "MIKA3D 6 Spools Dual Color Silk PLA Bundle, 1.75mm 3D Printer Filament",
+      "url": "https://www.amazon.com/dp/B0BMLD2GYD",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0BMLD2GYD.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 24.0,
+      "priceIls": 80.0,
+      "priceDisplay": "$24 · ₪80",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.149090+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B092M6KL11",
+      "title": "AMOLEN PLA 3D Printer Filament PLA Filament 1.75mm Silk Filament Bundle,Gold, Silver,Bronze, Red Copper,3D Printing Filament Bundle, 200gX 4 Spools",
+      "url": "https://www.amazon.com/dp/B092M6KL11",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B092M6KL11.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 24.0,
+      "priceIls": 79.0,
+      "priceDisplay": "$24 · ₪79",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.241949+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6252,7 +6195,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.660599+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.384504+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6271,26 +6214,45 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.856835+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.482034+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0H1HZFCTF",
-      "title": "Tricolor Silk PLA+ 3D Printer Filament Bundle, Shiny Silk PLA+ Filament 1.75mm Pack, Shiny Multi Color Change, Smooth Multicolor PLA+ Filament for Christmas Decorations - 4 Spools 250g Each",
-      "url": "https://www.amazon.com/dp/B0H1HZFCTF",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H1HZFCTF.01.LZZZZZZZ.jpg",
+      "asin": "B0G4VYZMWG",
+      "title": "JAYO PETG 3D Printer Filament Bundle 1.75mm, 250g, 8-Pack",
+      "url": "https://www.amazon.com/dp/B0G4VYZMWG",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0G4VYZMWG.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
-      "material": "PLA+",
+      "material": "PETG",
       "price": 24.0,
       "priceIls": 80.0,
       "priceDisplay": "$24 · ₪80",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
-      "freeShipping": false,
-      "shippingKnown": false,
+      "freeShipping": true,
+      "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.922311+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.324456+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GYNY14KD",
+      "title": "Bamboo Original ABS Filament Refill for Bambu X2D/X1C/P2S/P1S/H2C/H2D 3D Printing Filament High Toughness Heat Stable Eco Friendly 3D Filament, 1.75mm 1kg (2.2lbs) No Spool(Black 40101)",
+      "url": "https://www.amazon.com/dp/B0GYNY14KD",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GYNY14KD.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "ABS",
+      "price": 24.0,
+      "priceIls": 79.0,
+      "priceDisplay": "$24 · ₪79",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:36.903945+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6309,7 +6271,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.016407+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.641274+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6328,7 +6290,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.888787+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.069253+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6347,7 +6309,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.515896+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.364082+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6366,7 +6328,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:31.125571+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.665981+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6385,7 +6347,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.203426+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.164254+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6404,7 +6366,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.315903+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.209130+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6423,7 +6385,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.996420+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.569538+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6442,7 +6404,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.024764+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.599706+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6461,26 +6423,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.332084+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0H1HNP2DJ",
-      "title": "Silk PLA+ 3D Printer Filament Bundle, Shiny Multi Color Change, Tricolor PLA+ Filament 1.75mm for Most 3D Printers, Smooth Multicolor PLA+ Filament for Christmas Decorations - 250g*4 Spools",
-      "url": "https://www.amazon.com/dp/B0H1HNP2DJ",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H1HNP2DJ.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA+",
-      "price": 25.0,
-      "priceIls": 83.0,
-      "priceDisplay": "$25 · ₪83",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.558750+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.765064+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6499,7 +6442,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.782886+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.020937+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6518,7 +6461,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.923120+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.113617+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0HFJZYCTZ",
+      "title": "Polymaker Panchroma Matte PLA Bundle 250G, 3d Printer Filament",
+      "url": "https://www.amazon.com/dp/B0HFJZYCTZ",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0HFJZYCTZ.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 25.0,
+      "priceIls": 83.0,
+      "priceDisplay": "$25 · ₪83",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.308856+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6537,7 +6499,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.326286+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.355437+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H1HNP2DJ",
+      "title": "Silk PLA+ 3D Printer Filament Bundle, Shiny Multi Color Change, Tricolor PLA+ Filament 1.75mm for Most 3D Printers, Smooth Multicolor PLA+ Filament for Christmas Decorations - 250g*4 Spools",
+      "url": "https://www.amazon.com/dp/B0H1HNP2DJ",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H1HNP2DJ.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA+",
+      "price": 25.0,
+      "priceIls": 83.0,
+      "priceDisplay": "$25 · ₪83",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.617643+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6556,7 +6537,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.071218+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.535903+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6575,7 +6556,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.784596+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.889761+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6594,7 +6575,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.948810+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.998757+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6613,7 +6594,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.359708+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.780081+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6632,26 +6613,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.036712+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.171677+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0F5GPD59N",
-      "title": "Dynta 250g PLA 3D Printer Filament for Beginners, 1.75mm/±0.02mm 6 Colors",
-      "url": "https://www.amazon.com/dp/B0F5GPD59N",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0F5GPD59N.01.LZZZZZZZ.jpg",
+      "asin": "B0H4YR99DW",
+      "title": "Tricolor Silk PLA+ 3D Printer Filament Bundle, Shiny Silk PLA+ Filament 1.75mm, Shiny Multicolor Transition, Multicolor PLA+ Filament for Christmas Decorations - 4 Spools 250g Each",
+      "url": "https://www.amazon.com/dp/B0H4YR99DW",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H4YR99DW.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 27.0,
-      "priceIls": 90.0,
-      "priceDisplay": "$27 · ₪90",
+      "material": "PLA+",
+      "price": 26.0,
+      "priceIls": 86.0,
+      "priceDisplay": "$26 · ₪86",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
+      "freeShipping": false,
+      "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.744841+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.966513+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6670,7 +6651,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.603933+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.274434+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6689,7 +6670,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.344133+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.811933+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6708,7 +6689,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.723420+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.987616+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6727,7 +6708,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.232540+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.179265+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0C6614QG1",
+      "title": "Kretrum Silk Dual Color 3D Printer Filament Bundle, 1.75 mm Color Changing PLA Bundle, 4 Spools 250g Each (Rose & Blue, Red & Gold, Violet & Green, Blue & Green)",
+      "url": "https://www.amazon.com/dp/B0C6614QG1",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0C6614QG1.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 28.0,
+      "priceIls": 93.0,
+      "priceDisplay": "$28 · ₪93",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.225710+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6746,7 +6746,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.276656+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.736088+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6765,7 +6765,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.417723+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.809725+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6784,7 +6784,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.502450+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.868429+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6803,45 +6803,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.754630+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0H36J72Y7",
-      "title": "YOOPAI Matte PLA+ Filament 1.75mm, 250g Starter Color Bundle, 8 Rolls",
-      "url": "https://www.amazon.com/dp/B0H36J72Y7",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H36J72Y7.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA+",
-      "price": 28.0,
-      "priceIls": 95.0,
-      "priceDisplay": "$28 · ₪95",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.810936+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0DDPVDRN2",
-      "title": "SUNLU 3D Printer Filament Bundle, Silk Filament Multicolor, Individually Vacuum Packed, Dual Color*5, Triple Color *3, 2kg in Total",
-      "url": "https://www.amazon.com/dp/B0DDPVDRN2",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DDPVDRN2.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "OTHER",
-      "price": 28.0,
-      "priceIls": 95.0,
-      "priceDisplay": "$28 · ₪95",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.839145+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.005723+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6860,26 +6822,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.895216+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0G4VYZMWG",
-      "title": "JAYO PETG 3D Printer Filament Bundle 1.75mm, 250g, 8-Pack",
-      "url": "https://www.amazon.com/dp/B0G4VYZMWG",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0G4VYZMWG.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 28.0,
-      "priceIls": 93.0,
-      "priceDisplay": "$28 · ₪93",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.268767+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.098794+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6898,7 +6841,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.498454+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.445964+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6917,7 +6860,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.583829+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.491365+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6936,7 +6879,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.612075+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.507117+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6955,7 +6898,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.797156+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.372082+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6974,26 +6917,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.934336+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GQM5FQYN",
-      "title": "OVERTURE High Speed Matte TPU Filament 95A 1.75mm, 1kg Matte Brown",
-      "url": "https://www.amazon.com/dp/B0GQM5FQYN",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GQM5FQYN.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "TPU",
-      "price": 29.0,
-      "priceIls": 96.0,
-      "priceDisplay": "$29 · ₪96",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.134440+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.450227+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7012,7 +6936,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.461691+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.337008+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GQM3HK4H",
+      "title": "OVERTURE High Speed Matte TPU Filament 95A 1.75mm, 1kg Matte Chocolate",
+      "url": "https://www.amazon.com/dp/B0GQM3HK4H",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GQM3HK4H.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "TPU",
+      "price": 29.0,
+      "priceIls": 96.0,
+      "priceDisplay": "$29 · ₪96",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:31.567504+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7031,7 +6974,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.968528+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.554351+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GSBCSZ83",
+      "title": "Glow in The Dark PLA+3D Printer Filament, PLA+Filament 1.75 mm, Stronger Lighting Effect, Glow Filament Multicolor for Most 3D Printers, 4 Spools 250g Each - Green, Blue, Blue-Green, Rainbow",
+      "url": "https://www.amazon.com/dp/B0GSBCSZ83",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GSBCSZ83.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA+",
+      "price": 29.0,
+      "priceIls": 96.0,
+      "priceDisplay": "$29 · ₪96",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.927900+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7050,7 +7012,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.153614+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.711883+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7069,7 +7031,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.426314+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.853403+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7088,7 +7050,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.561080+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.906790+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7107,7 +7069,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.696402+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.974232+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7126,45 +7088,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:30.873538+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0BPJKLYJ8",
-      "title": "MIKA3D 6 Spools Bicolor Dual Color 1.75mm 3D Printer Filament Bundle, 3D Printing Silk PLA, Silk Red-Gold/Red-Black/Black-Orange/Gold-Copper/Lime Green-Blue/Green-Purple, 3D Silk PLA 250g X 6 Spools",
-      "url": "https://www.amazon.com/dp/B0BPJKLYJ8",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0BPJKLYJ8.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 30.0,
-      "priceIls": 100.0,
-      "priceDisplay": "$30 · ₪100",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.145791+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0BMLD2GYD",
-      "title": "MIKA3D 6 Spools Dual Color Silk PLA Bundle, 1.75mm 3D Printer Filament",
-      "url": "https://www.amazon.com/dp/B0BMLD2GYD",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0BMLD2GYD.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 30.0,
-      "priceIls": 100.0,
-      "priceDisplay": "$30 · ₪100",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.174715+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.525805+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7183,7 +7107,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.304697+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.750398+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0BN7FL9NL",
+      "title": "SUNLU 250g Filament Bundle 1.75mm, Multicolor 3D Printer Filament",
+      "url": "https://www.amazon.com/dp/B0BN7FL9NL",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0BN7FL9NL.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "OTHER",
+      "price": 30.0,
+      "priceIls": 101.0,
+      "priceDisplay": "$30 · ₪101",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.824488+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7202,7 +7145,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.446285+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.839029+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H33HY23P",
+      "title": "AMOLEN Matte PLA 3D Printer Filament Bundle, Multicolor Gradient Rainbow PLA 1.75mm Pack, Fast Color Change 3D Printing Filament for Most FDM 3D Printer, 200g X 4 Spools",
+      "url": "https://www.amazon.com/dp/B0H33HY23P",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H33HY23P.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 30.0,
+      "priceIls": 100.0,
+      "priceDisplay": "$30 · ₪100",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.990118+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7221,7 +7183,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.065067+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.186445+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H5PNKR3N",
+      "title": "8 Color PETG 3D Printer Filament Bundle, Heat & Water Resistant PETG Filament 1.75mm, High Toughness & Durable, Ideal for Functional Parts & Large Multicolor Print Jobs - 8 Spools 250g Each",
+      "url": "https://www.amazon.com/dp/B0H5PNKR3N",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H5PNKR3N.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 30.0,
+      "priceIls": 100.0,
+      "priceDisplay": "$30 · ₪100",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.753182+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7240,7 +7221,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.033842+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.874870+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7259,7 +7240,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.263088+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.634439+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7278,7 +7259,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.591973+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.791669+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7297,7 +7278,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.619327+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.806106+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7316,7 +7297,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.461089+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.298760+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7335,7 +7316,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.490059+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.312966+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7354,7 +7335,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.800568+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.454550+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7373,7 +7354,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.912658+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.525405+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7392,7 +7373,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.052830+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.614625+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7411,7 +7392,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.094311+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.201326+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7430,7 +7411,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.239639+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.293626+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7449,7 +7430,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.412751+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.400443+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7468,7 +7449,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.576137+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.355558+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0HC7DYZRR",
+      "title": "ELEGOO PLA Basic 3D Printer Filament Bundle 1.75mm 250g Spool, 8 Pack",
+      "url": "https://www.amazon.com/dp/B0HC7DYZRR",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0HC7DYZRR.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 32.0,
+      "priceIls": 107.0,
+      "priceDisplay": "$32 · ₪107",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.829554+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7487,7 +7487,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.646662+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.819934+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7506,7 +7506,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.398902+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.838742+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0DDPVDRN2",
+      "title": "SUNLU 3D Printer Filament Bundle, Silk Filament Multicolor, Individually Vacuum Packed, Dual Color*5, Triple Color *3, 2kg in Total",
+      "url": "https://www.amazon.com/dp/B0DDPVDRN2",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DDPVDRN2.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "OTHER",
+      "price": 33.0,
+      "priceIls": 110.0,
+      "priceDisplay": "$33 · ₪110",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.067903+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7525,7 +7544,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.441858+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.415460+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7544,7 +7563,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.345640+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.677046+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7563,7 +7582,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.511206+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.747754+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7582,7 +7601,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.195315+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.121307+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7601,7 +7620,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:28.960680+00:00",
+      "verifiedAt": "2026-11-30T08:12:30.596885+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7620,7 +7639,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.805912+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.028457+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7639,7 +7658,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:29.997056+00:00",
+      "verifiedAt": "2026-11-30T08:12:31.122551+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7658,26 +7677,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.518371+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0DK7BWJX9",
-      "title": "ELEGOO Rapid PLA Plus 3D Printer Filament Bundle 1.75mm 8 Colors 8x250g",
-      "url": "https://www.amazon.com/dp/B0DK7BWJX9",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DK7BWJX9.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA+",
-      "price": 34.0,
-      "priceIls": 113.0,
-      "priceDisplay": "$34 · ₪113",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.603796+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.327186+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7696,7 +7696,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.632690+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.370309+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7715,7 +7715,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.772428+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.440690+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7734,7 +7734,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.828740+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.468221+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7753,7 +7753,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.220690+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.706371+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7772,26 +7772,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.474426+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GYNWLN2F",
-      "title": "PLA 3D Printer Filament Bundle 1.75mm, 6 Colors Pastel 250g Each",
-      "url": "https://www.amazon.com/dp/B0GYNWLN2F",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GYNWLN2F.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 34.0,
-      "priceIls": 113.0,
-      "priceDisplay": "$34 · ₪113",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.586627+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.853590+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7810,7 +7791,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.210367+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.278293+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7829,7 +7810,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.355206+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.370320+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H69KTP71",
+      "title": "8P Multicolor Glow in the Dark PLA+ & Tricolor Silk Filament 1.75mm",
+      "url": "https://www.amazon.com/dp/B0H69KTP71",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H69KTP71.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA+",
+      "price": 34.0,
+      "priceIls": 113.0,
+      "priceDisplay": "$34 · ₪113",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.677274+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7848,7 +7848,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.741159+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.344004+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7867,7 +7867,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.279205+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.164942+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0F5GPD59N",
+      "title": "Dynta 250g PLA 3D Printer Filament for Beginners, 1.75mm/±0.02mm 6 Colors",
+      "url": "https://www.amazon.com/dp/B0F5GPD59N",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0F5GPD59N.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 35.0,
+      "priceIls": 116.0,
+      "priceDisplay": "$35 · ₪116",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.426635+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7886,7 +7905,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.879630+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.416723+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7905,7 +7924,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:39.906825+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.435366+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7924,7 +7943,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:40.235769+00:00",
+      "verifiedAt": "2026-11-30T08:12:36.620404+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7943,7 +7962,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:41.085304+00:00",
+      "verifiedAt": "2026-11-30T08:12:37.066584+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7962,7 +7981,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.248557+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.721774+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7981,7 +8000,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.724664+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.555256+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8000,7 +8019,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.894244+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.737974+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8019,7 +8038,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.089844+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.920879+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8038,7 +8057,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.192718+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.690539+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8057,7 +8076,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.152262+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.232633+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8076,7 +8095,64 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.384340+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.385264+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H6G6146M",
+      "title": "UGUESS Silk PLA+ 3D Printer Filament Bundle, 1.75mm Shiny Silk PLA+, 250g×8",
+      "url": "https://www.amazon.com/dp/B0H6G6146M",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H6G6146M.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA+",
+      "price": 39.0,
+      "priceIls": 130.0,
+      "priceDisplay": "$39 · ₪130",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.707855+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H15RS41P",
+      "title": "ELEGOO PLA 3D Printer Filament Bundle 4KG Black/White/Brown/Beige",
+      "url": "https://www.amazon.com/dp/B0H15RS41P",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H15RS41P.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 39.0,
+      "priceIls": 130.0,
+      "priceDisplay": "$39 · ₪130",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.722923+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H15MCGLZ",
+      "title": "ELEGOO PLA Plus 3D Printer Filament 4KG Bundle Brown/Beige/Orange/Yellow",
+      "url": "https://www.amazon.com/dp/B0H15MCGLZ",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H15MCGLZ.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA+",
+      "price": 39.0,
+      "priceIls": 130.0,
+      "priceDisplay": "$39 · ₪130",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.813717+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8095,7 +8171,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.005852+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.844980+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8114,7 +8190,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.164827+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.674899+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8133,7 +8209,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.387172+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.794871+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8152,7 +8228,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.670560+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.942589+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8171,7 +8247,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.555589+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.476380+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H8ZKR2PM",
+      "title": "Polymaker PETG Filament 1.75mm 4KG Bundle, Black + White + Grey + Army Brown",
+      "url": "https://www.amazon.com/dp/B0H8ZKR2PM",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H8ZKR2PM.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 41.0,
+      "priceIls": 135.0,
+      "priceDisplay": "$41 · ₪135",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.936165+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8190,7 +8285,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.809294+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.601982+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8209,7 +8304,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.288416+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.194207+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8228,7 +8323,45 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.978304+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.798606+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GYNWLN2F",
+      "title": "PLA 3D Printer Filament Bundle 1.75mm, 6 Colors Pastel 250g Each",
+      "url": "https://www.amazon.com/dp/B0GYNWLN2F",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GYNWLN2F.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 44.0,
+      "priceIls": 146.0,
+      "priceDisplay": "$44 · ₪146",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.897988+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0HCCK2JSF",
+      "title": "Polymaker PLA Pro Filament 1.75mm 4KG Bundle, High-Impact Resistance, Brown + Army Beige + Army Green + White",
+      "url": "https://www.amazon.com/dp/B0HCCK2JSF",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0HCCK2JSF.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA+",
+      "price": 44.0,
+      "priceIls": 146.0,
+      "priceDisplay": "$44 · ₪146",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.905358+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8247,7 +8380,45 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.951184+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.127894+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GT1CHL9M",
+      "title": "BESPORTBLE 8 Pastel PLA Filament Bundle, 2KG 3D Printer Filament 1.75mm",
+      "url": "https://www.amazon.com/dp/B0GT1CHL9M",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GT1CHL9M.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 47.0,
+      "priceIls": 156.0,
+      "priceDisplay": "$47 · ₪156",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.036428+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GSZVDZM3",
+      "title": "8 Pastel PLA Filament Bundle, 2KG 3D Printer Filament 1.75mm",
+      "url": "https://www.amazon.com/dp/B0GSZVDZM3",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GSZVDZM3.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 47.0,
+      "priceIls": 157.0,
+      "priceDisplay": "$47 · ₪157",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.430690+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8266,7 +8437,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.136886+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.659273+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8285,64 +8456,45 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:35.698715+00:00",
+      "verifiedAt": "2026-11-30T08:12:33.958341+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0GWQSSKGQ",
-      "title": "Dynta 10 Colors 250g PLA 3D Printer Filament for Beginners, 1.75mm/±0.02mm",
-      "url": "https://www.amazon.com/dp/B0GWQSSKGQ",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GWQSSKGQ.01.LZZZZZZZ.jpg",
+      "asin": "B0GXKB94W7",
+      "title": "UJOY3D Elite PLA+ Multicolor 3D Printer Filament Bundle, PLA+ 1.75mm 4kg",
+      "url": "https://www.amazon.com/dp/B0GXKB94W7",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GXKB94W7.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 50.0,
-      "priceIls": 166.0,
-      "priceDisplay": "$50 · ₪166",
+      "material": "PLA+",
+      "price": 53.0,
+      "priceIls": 177.0,
+      "priceDisplay": "$53 · ₪177",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.866408+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.648187+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0GSZVDZM3",
-      "title": "8 Pastel PLA Filament Bundle, 2KG 3D Printer Filament 1.75mm",
-      "url": "https://www.amazon.com/dp/B0GSZVDZM3",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GSZVDZM3.01.LZZZZZZZ.jpg",
+      "asin": "B0GYNHSLNK",
+      "title": "20 Color Bundle PETG 3D Printer Filament, Multicolor Strong PETG Filament 1.75mm, Individually Vacuum Packed, 0.2kg per Spool, 20 Pack, Total 4kg",
+      "url": "https://www.amazon.com/dp/B0GYNHSLNK",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GYNHSLNK.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 53.0,
-      "priceIls": 175.0,
-      "priceDisplay": "$53 · ₪175",
+      "material": "PETG",
+      "price": 57.0,
+      "priceIls": 190.0,
+      "priceDisplay": "$57 · ₪190",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
+      "freeShipping": false,
+      "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.470404+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0C2HHJDJX",
-      "title": "PLA Filament Bundle 1.75mm 10x250g, 10 Pack 250g Sample 3D Printer Filament, 3D Printing Filament Multi Pack",
-      "url": "https://www.amazon.com/dp/B0C2HHJDJX",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0C2HHJDJX.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 56.0,
-      "priceIls": 186.0,
-      "priceDisplay": "$56 · ₪186",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:34.403869+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.662667+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8361,7 +8513,121 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.752910+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.571018+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H69HD13T",
+      "title": "16Colors Pre-Dried PLA+ 3D Filament Bundle, Moisture Content<0.3%",
+      "url": "https://www.amazon.com/dp/B0H69HD13T",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H69HD13T.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA+",
+      "price": 60.0,
+      "priceIls": 200.0,
+      "priceDisplay": "$60 · ₪200",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.951256+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0C2HHJDJX",
+      "title": "PLA Filament Bundle 1.75mm 10x250g, 10 Pack 250g Sample 3D Printer Filament, 3D Printing Filament Multi Pack",
+      "url": "https://www.amazon.com/dp/B0C2HHJDJX",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0C2HHJDJX.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 65.0,
+      "priceIls": 216.0,
+      "priceDisplay": "$65 · ₪216",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:33.270961+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0G1XTWY5K",
+      "title": "Pre-Dried ABS Filament 1.75mm, 4×1kg, Black/Black/White/Grey",
+      "url": "https://www.amazon.com/dp/B0G1XTWY5K",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0G1XTWY5K.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "ABS",
+      "price": 76.0,
+      "priceIls": 253.0,
+      "priceDisplay": "$76 · ₪253",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:36.479447+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0DPFM18VS",
+      "title": "Kingroon 10KG PETG 3D Printer Filament 1.75 mm, Multicolor Bundle",
+      "url": "https://www.amazon.com/dp/B0DPFM18VS",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DPFM18VS.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 85.0,
+      "priceIls": 283.0,
+      "priceDisplay": "$85 · ₪283",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.859915+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H2Z1CV7X",
+      "title": "ELEGOO Rapid PETG 3D Printer Filament 1.75mm 10KG Multicolor Bundle",
+      "url": "https://www.amazon.com/dp/B0H2Z1CV7X",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H2Z1CV7X.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 110.0,
+      "priceIls": 367.0,
+      "priceDisplay": "$110 · ₪367",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.783697+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H5PLJXHP",
+      "title": "12 KG PETG 3D Printer Filament Bundle, Heat & Water Resistant PETG Filament 1.75mm, Strong & Durable, Ideal for Functional Parts & Large Multicolor Print Jobs - 12 Color 1kg Each",
+      "url": "https://www.amazon.com/dp/B0H5PLJXHP",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H5PLJXHP.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 115.0,
+      "priceIls": 382.0,
+      "priceDisplay": "$115 · ₪382",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-11-30T08:12:34.247965+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8380,7 +8646,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.781184+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.586568+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8399,7 +8665,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:37.062027+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.889932+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8418,7 +8684,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.950304+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.768697+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8437,7 +8703,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-11-29T20:30:36.527086+00:00",
+      "verifiedAt": "2026-11-30T08:12:34.461134+00:00",
       "source": "Deal4Real"
     }
   ]
