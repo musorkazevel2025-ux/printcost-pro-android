@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T14:29:22.625914+00:00",
+  "updatedAt": "2026-12-31T19:51:34.890379+00:00",
   "country": "IL",
   "source": "Deal4Real / Amazon",
-  "count": 457,
+  "count": 452,
   "deals": [
     {
       "asin": "B0D4Q1221L",
@@ -20,7 +20,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.625070+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.889367+00:00",
       "source": "Deal4Real"
     },
     {
@@ -39,7 +39,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.948093+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.798366+00:00",
       "source": "Deal4Real"
     },
     {
@@ -58,7 +58,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.136371+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.282542+00:00",
       "source": "Deal4Real"
     },
     {
@@ -77,26 +77,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.511765+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0BPJJ7W52",
-      "title": "MIKA3D 16 Colors Silk Shiny PLA Filament Sample Pack, Each Color 4 Meter Length, Total 64m Silk Shiny PLA 3D Printer 3D Pen Material Refill Sample Pack",
-      "url": "https://www.amazon.com/dp/B0BPJJ7W52",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0BPJJ7W52.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 9.0,
-      "priceIls": 30.0,
-      "priceDisplay": "$9 · ₪30",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.825739+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.725055+00:00",
       "source": "Deal4Real"
     },
     {
@@ -115,7 +96,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.194967+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.105789+00:00",
       "source": "Deal4Real"
     },
     {
@@ -134,7 +115,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.358883+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.315878+00:00",
       "source": "Deal4Real"
     },
     {
@@ -153,7 +134,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.371423+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.332060+00:00",
       "source": "Deal4Real"
     },
     {
@@ -172,7 +153,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.765919+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.339484+00:00",
       "source": "Deal4Real"
     },
     {
@@ -191,7 +172,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.812217+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.635925+00:00",
       "source": "Deal4Real"
     },
     {
@@ -210,7 +191,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.169734+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.073454+00:00",
       "source": "Deal4Real"
     },
     {
@@ -229,7 +210,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.421680+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.397171+00:00",
       "source": "Deal4Real"
     },
     {
@@ -248,7 +229,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.576071+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.608703+00:00",
       "source": "Deal4Real"
     },
     {
@@ -267,7 +248,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.705948+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.806288+00:00",
       "source": "Deal4Real"
     },
     {
@@ -286,7 +267,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.786066+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.888833+00:00",
       "source": "Deal4Real"
     },
     {
@@ -305,7 +286,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.876552+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.019519+00:00",
       "source": "Deal4Real"
     },
     {
@@ -324,7 +305,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.486740+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.692112+00:00",
       "source": "Deal4Real"
     },
     {
@@ -343,7 +324,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.536797+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.758210+00:00",
       "source": "Deal4Real"
     },
     {
@@ -362,7 +343,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.561985+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.790979+00:00",
       "source": "Deal4Real"
     },
     {
@@ -381,7 +362,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.757131+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.752160+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0DTGC1RF8",
+      "title": "NextShapes PLA Filament 1.75mm,Refill for Reusable Spools,1KG",
+      "url": "https://www.amazon.com/dp/B0DTGC1RF8",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DTGC1RF8.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 11.0,
+      "priceIls": 38.0,
+      "priceDisplay": "$11 · ₪38",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:32.700558+00:00",
       "source": "Deal4Real"
     },
     {
@@ -400,7 +400,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.016227+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.879212+00:00",
       "source": "Deal4Real"
     },
     {
@@ -419,7 +419,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.106515+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.992574+00:00",
       "source": "Deal4Real"
     },
     {
@@ -438,7 +438,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.182353+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.089605+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H941NXFL",
+      "title": "PLA 3D Printer Filament 1.75mm 1KG, Beginner Friendly, Black PLA",
+      "url": "https://www.amazon.com/dp/B0H941NXFL",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H941NXFL.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 11.0,
+      "priceIls": 38.0,
+      "priceDisplay": "$11 · ₪38",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:33.235088+00:00",
       "source": "Deal4Real"
     },
     {
@@ -457,7 +476,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.485042+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.478464+00:00",
       "source": "Deal4Real"
     },
     {
@@ -476,7 +495,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.825407+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.937922+00:00",
       "source": "Deal4Real"
     },
     {
@@ -495,7 +514,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.443007+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.260443+00:00",
       "source": "Deal4Real"
     },
     {
@@ -514,7 +533,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.783587+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.603588+00:00",
       "source": "Deal4Real"
     },
     {
@@ -533,7 +552,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.906956+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.749812+00:00",
       "source": "Deal4Real"
     },
     {
@@ -552,7 +571,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.920656+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.766035+00:00",
       "source": "Deal4Real"
     },
     {
@@ -571,7 +590,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.975776+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.830537+00:00",
       "source": "Deal4Real"
     },
     {
@@ -590,26 +609,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.093678+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0H941NXFL",
-      "title": "PLA 3D Printer Filament 1.75mm 1KG, Beginner Friendly, Black PLA",
-      "url": "https://www.amazon.com/dp/B0H941NXFL",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H941NXFL.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 12.0,
-      "priceIls": 40.0,
-      "priceDisplay": "$12 · ₪40",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.295867+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.976295+00:00",
       "source": "Deal4Real"
     },
     {
@@ -628,7 +628,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.308501+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.251233+00:00",
       "source": "Deal4Real"
     },
     {
@@ -647,7 +647,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.384011+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.348340+00:00",
       "source": "Deal4Real"
     },
     {
@@ -666,7 +666,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.434195+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.413373+00:00",
       "source": "Deal4Real"
     },
     {
@@ -685,7 +685,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.446813+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.429474+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B08CK838XP",
+      "title": "Geeetech PETG Filament 1.75mm Black, 1kg Spool 3D Printer Filament",
+      "url": "https://www.amazon.com/dp/B08CK838XP",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B08CK838XP.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 12.0,
+      "priceIls": 40.0,
+      "priceDisplay": "$12 · ₪40",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:33.756769+00:00",
       "source": "Deal4Real"
     },
     {
@@ -704,7 +723,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.692253+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.789794+00:00",
       "source": "Deal4Real"
     },
     {
@@ -723,7 +742,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.773003+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.872145+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0FNWCWYV3",
+      "title": "NextShapes PETG Filament Refill 1.75mm, Spool-Free,(Gray 1KG)",
+      "url": "https://www.amazon.com/dp/B0FNWCWYV3",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FNWCWYV3.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 12.0,
+      "priceIls": 41.0,
+      "priceDisplay": "$12 · ₪41",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:33.986770+00:00",
       "source": "Deal4Real"
     },
     {
@@ -742,7 +780,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.928669+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.085510+00:00",
       "source": "Deal4Real"
     },
     {
@@ -761,7 +799,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.943639+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.102155+00:00",
       "source": "Deal4Real"
     },
     {
@@ -780,7 +818,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.057226+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.184294+00:00",
       "source": "Deal4Real"
     },
     {
@@ -799,7 +837,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.070862+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.200810+00:00",
       "source": "Deal4Real"
     },
     {
@@ -818,7 +856,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.175892+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.331675+00:00",
       "source": "Deal4Real"
     },
     {
@@ -837,7 +875,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.411026+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.609744+00:00",
       "source": "Deal4Real"
     },
     {
@@ -856,7 +894,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.423603+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.626325+00:00",
       "source": "Deal4Real"
     },
     {
@@ -875,7 +913,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.436168+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.642684+00:00",
       "source": "Deal4Real"
     },
     {
@@ -894,7 +932,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.474012+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.675705+00:00",
       "source": "Deal4Real"
     },
     {
@@ -913,7 +951,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.524293+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.741996+00:00",
       "source": "Deal4Real"
     },
     {
@@ -932,7 +970,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.574598+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.807335+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0FZK268ZC",
+      "title": "NextShapes PETG 3D Printer Filament 1.75mm,1KG Cardboard Spool",
+      "url": "https://www.amazon.com/dp/B0FZK268ZC",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FZK268ZC.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 12.0,
+      "priceIls": 39.0,
+      "priceDisplay": "$12 · ₪39",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:34.873057+00:00",
       "source": "Deal4Real"
     },
     {
@@ -951,7 +1008,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.355092+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.467486+00:00",
       "source": "Deal4Real"
     },
     {
@@ -970,7 +1027,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.208020+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.963566+00:00",
       "source": "Deal4Real"
     },
     {
@@ -989,7 +1046,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.757310+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.571346+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1008,7 +1065,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.866063+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.684407+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1027,7 +1084,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.893214+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.733767+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1046,7 +1103,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.934348+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.782244+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1065,7 +1122,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.989307+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.846824+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1084,7 +1141,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.029351+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.895364+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1103,7 +1160,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.042104+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.911641+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1122,7 +1179,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.054884+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.927761+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1141,7 +1198,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.080752+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.960060+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1160,7 +1217,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.119279+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.008910+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1179,7 +1236,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.131879+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.025107+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1198,7 +1255,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.157220+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.057332+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1217,7 +1274,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.207605+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.121968+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1236,7 +1293,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.220177+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.138042+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1255,7 +1312,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.232891+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.154254+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1274,7 +1331,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.245473+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.170513+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1293,7 +1350,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.258065+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.186628+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1312,7 +1369,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.270737+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.202807+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1331,7 +1388,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.283317+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.218979+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1350,7 +1407,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.321147+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.267355+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1369,7 +1426,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.333746+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.283486+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1380,15 +1437,15 @@
       "marketplace": "www.amazon.com",
       "material": "PLA",
       "price": 13.0,
-      "priceIls": 45.0,
-      "priceDisplay": "$13 · ₪45",
+      "priceIls": 43.0,
+      "priceDisplay": "$13 · ₪43",
       "oldPrice": null,
       "oldPriceDisplay": "",
       "discount": 0.0,
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.346357+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.299739+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1407,7 +1464,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.409099+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.380911+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1426,7 +1483,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.459592+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.445725+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1445,7 +1502,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.498439+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.494537+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1464,7 +1521,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.537641+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.543138+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1483,7 +1540,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.550398+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.559430+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0C8NP63GD",
+      "title": "PETG Filament, 3D Printer Filament 1.75mm 1KG (2.2lbs), Black",
+      "url": "https://www.amazon.com/dp/B0C8NP63GD",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0C8NP63GD.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 13.0,
+      "priceIls": 43.0,
+      "priceDisplay": "$13 · ₪43",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:33.773190+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1502,7 +1578,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.746475+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.855453+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1521,7 +1597,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.812576+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.921536+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1540,7 +1616,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.838037+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.954240+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1559,7 +1635,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.915297+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.068876+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1578,7 +1654,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.987099+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.135086+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1597,7 +1673,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.097071+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.233439+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1616,7 +1692,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.123230+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.266255+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1635,7 +1711,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.149578+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.298991+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1654,7 +1730,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.188856+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.347932+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1673,7 +1749,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.201652+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.364192+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1692,7 +1768,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.214641+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.380582+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1711,7 +1787,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.319989+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.495159+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1730,7 +1806,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.333057+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.511735+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1749,7 +1825,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.346047+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.528209+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1768,7 +1844,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.359294+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.544532+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1787,7 +1863,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.372516+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.560818+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1806,7 +1882,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.499294+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.708711+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1825,7 +1901,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.549310+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.774558+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1844,7 +1920,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.599881+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.840052+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1863,7 +1939,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.421966+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.551288+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1882,7 +1958,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.038901+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.733833+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1901,7 +1977,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.652476+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.457026+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1920,7 +1996,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.731314+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.538905+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1939,7 +2015,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.744293+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.555079+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1958,7 +2034,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.839294+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.651992+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1977,7 +2053,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.852814+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.668159+00:00",
       "source": "Deal4Real"
     },
     {
@@ -1996,7 +2072,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.879394+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.716690+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2015,7 +2091,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.962011+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.814429+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2034,7 +2110,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.002743+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.863068+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2053,7 +2129,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.067770+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.943910+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2072,7 +2148,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.144571+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.041273+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2091,7 +2167,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.396561+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.364740+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2110,7 +2186,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.511773+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.510802+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0FLK3K5QT",
+      "title": "Crystal Rainbow PLA 3D Printer Filament, Rainbow Yellow Green",
+      "url": "https://www.amazon.com/dp/B0FLK3K5QT",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FLK3K5QT.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 14.0,
+      "priceIls": 46.0,
+      "priceDisplay": "$14 · ₪46",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:33.575892+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2129,7 +2224,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.563286+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.592292+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2148,7 +2243,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.601820+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.641713+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2167,7 +2262,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.614556+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.658179+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2186,7 +2281,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.627397+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.674824+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2205,7 +2300,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.640117+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.691025+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2224,7 +2319,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.653143+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.707289+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2243,7 +2338,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.665906+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.723713+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2262,7 +2357,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.678939+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.740529+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2281,26 +2376,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.733061+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0DDTBR3L3",
-      "title": "SUNLU PETG Filament 1.75mm,1kg,Transparent purple",
-      "url": "https://www.amazon.com/dp/B0DDTBR3L3",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DDTBR3L3.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 14.0,
-      "priceIls": 47.0,
-      "priceDisplay": "$14 · ₪47",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.759819+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.838854+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2319,7 +2395,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.850827+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.970538+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2338,7 +2414,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.889395+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.036017+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2357,7 +2433,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.902338+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.052379+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2376,7 +2452,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.958431+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.118797+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2395,7 +2471,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.001354+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.151363+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2414,7 +2490,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.029864+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.167837+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2433,7 +2509,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.083935+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.217142+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2452,7 +2528,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.110183+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.249799+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2471,7 +2547,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.162837+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.315320+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0HCNGXT4M",
+      "title": "SUNLU PETG 2.0 Filament Refill 1.75mm, Black, 1KG",
+      "url": "https://www.amazon.com/dp/B0HCNGXT4M",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0HCNGXT4M.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PETG",
+      "price": 14.0,
+      "priceIls": 47.0,
+      "priceDisplay": "$14 · ₪47",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:34.397183+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2490,7 +2585,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.240773+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.413545+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2509,7 +2604,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.253862+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.429826+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2528,26 +2623,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.280707+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0H45WN1WV",
-      "title": "Green PETG Filament, 3D Printer Filament 1.75mm 1KG (2.2lbs)",
-      "url": "https://www.amazon.com/dp/B0H45WN1WV",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H45WN1WV.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 14.0,
-      "priceIls": 47.0,
-      "priceDisplay": "$14 · ₪47",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.306922+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.462548+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2566,26 +2642,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.448814+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0H45K5NPR",
-      "title": "Blue PETG Filament, 3D Printer Filament 1.75mm 1KG (2.2lbs), High Precision",
-      "url": "https://www.amazon.com/dp/B0H45K5NPR",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H45K5NPR.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 14.0,
-      "priceIls": 47.0,
-      "priceDisplay": "$14 · ₪47",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.461469+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.659181+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2604,7 +2661,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.587306+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.823731+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2623,7 +2680,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.612442+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.856544+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2642,7 +2699,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.917714+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.947201+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2661,7 +2718,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.931536+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.963313+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2680,7 +2737,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.083330+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.140940+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2699,7 +2756,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.139219+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.205485+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2718,7 +2775,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.679714+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.868286+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2737,26 +2794,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.706467+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0FQHWYMT8",
-      "title": "SUNLU 250g Rainbow PLA 3D Printer Filament Bundle Multicolor, 1kg in Total",
-      "url": "https://www.amazon.com/dp/B0FQHWYMT8",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FQHWYMT8.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 15.0,
-      "priceIls": 51.0,
-      "priceDisplay": "$15 · ₪51",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.145533+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.901422+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2775,7 +2813,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.041289+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.454379+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2794,7 +2832,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.714981+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.274110+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2813,7 +2851,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.301589+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.078090+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2832,26 +2870,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.353493+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B09LV7WJTN",
-      "title": "POLYMAKER ABS Filament 2.85mm Black, 1kg, High Heat & Impact Resistant, UV-Stable, Moisture-Free, Cardboard Spool",
-      "url": "https://www.amazon.com/dp/B09LV7WJTN",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B09LV7WJTN.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "ABS",
-      "price": 15.0,
-      "priceIls": 50.0,
-      "priceDisplay": "$15 · ₪50",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.585707+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.145786+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2870,7 +2889,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.589220+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.625021+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2889,7 +2908,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.719539+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.822528+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2908,7 +2927,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.799322+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.905120+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2927,7 +2946,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.863618+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.003108+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2946,7 +2965,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.293864+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.478878+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2965,7 +2984,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.398412+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.593487+00:00",
       "source": "Deal4Real"
     },
     {
@@ -2984,7 +3003,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.560459+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.508117+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3003,7 +3022,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.986627+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.027999+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3022,7 +3041,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.516048+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.668489+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3041,7 +3060,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.215894+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.515067+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3060,7 +3079,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.640976+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.983982+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3079,7 +3098,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.055529+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.471585+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3098,7 +3117,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.753200+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.323134+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3117,7 +3136,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.026197+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.716861+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3136,7 +3155,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.115699+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.848683+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3155,7 +3174,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.391975+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.195031+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3174,7 +3193,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.494215+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.309460+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3193,7 +3212,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.385638+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.577113+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3212,7 +3231,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.520855+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.459397+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3231,7 +3250,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.730118+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.719613+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3250,7 +3269,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.783554+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.784465+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3269,7 +3288,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.972894+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.011720+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3288,7 +3307,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.166849+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.237959+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3307,7 +3326,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.247442+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.335401+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3326,7 +3345,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.261993+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.029063+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3345,7 +3364,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.314693+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.094560+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3364,7 +3383,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.598886+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.391533+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3383,26 +3402,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.718403+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0HCNGXT4M",
-      "title": "SUNLU PETG 2.0 Filament Refill 1.75mm, Black, 1KG",
-      "url": "https://www.amazon.com/dp/B0HCNGXT4M",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0HCNGXT4M.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 17.0,
-      "priceIls": 57.0,
-      "priceDisplay": "$17 · ₪57",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.227758+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.522631+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3421,7 +3421,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.454540+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.378614+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3440,7 +3440,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.180400+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.254299+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3459,7 +3459,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.220554+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.302868+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3478,7 +3478,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.288053+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.384225+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3497,7 +3497,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.301438+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.400315+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3516,7 +3516,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.962477+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.215702+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3535,7 +3535,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.713011+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.071291+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3554,7 +3554,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.012758+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.419718+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3573,7 +3573,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.842485+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.470988+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3592,7 +3592,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.545845+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.342341+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3611,7 +3611,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.472292+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.462159+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3630,7 +3630,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.651245+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.622178+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3649,7 +3649,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.810542+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.816963+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3668,7 +3668,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.676572+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.234648+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3687,7 +3687,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.949905+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.618549+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3706,7 +3706,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.417544+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.227716+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3725,7 +3725,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.559273+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.358895+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3744,7 +3744,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.665756+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.473418+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3763,7 +3763,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:22.267506+00:00",
+      "verifiedAt": "2026-12-31T19:51:34.446215+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3782,7 +3782,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.903846+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.931144+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3801,7 +3801,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.013848+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.060223+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3820,7 +3820,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.125315+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.189333+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3839,7 +3839,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.395299+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.517702+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3858,7 +3858,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.598370+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.768406+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3877,7 +3877,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.611831+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.785154+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3896,7 +3896,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.625297+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.801653+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3915,7 +3915,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.693058+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.884977+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3934,7 +3934,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.762991+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.004801+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3953,26 +3953,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.689506+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0F1FVCNR2",
-      "title": "ABS Filament Low Odor ABS+ 3D Printing Grey Beige 1.75mm 1kg",
-      "url": "https://www.amazon.com/dp/B0F1FVCNR2",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0F1FVCNR2.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "ABS",
-      "price": 20.0,
-      "priceIls": 66.0,
-      "priceDisplay": "$20 · ₪66",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.702310+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.255595+00:00",
       "source": "Deal4Real"
     },
     {
@@ -3991,7 +3972,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.740481+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.306608+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4010,26 +3991,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.340634+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0G57X9DKR",
-      "title": "SUNLU ASA Filament 1.75mm, UV/Rain/Heat Resistant Tough 3D Printer Filament, Great for Printing Outdoor Functional Mechanical Parts, 1kg Spool (2.2lbs), Yellow",
-      "url": "https://www.amazon.com/dp/B0G57X9DKR",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0G57X9DKR.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "ASA",
-      "price": 20.0,
-      "priceIls": 66.0,
-      "priceDisplay": "$20 · ₪66",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.507108+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.127493+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4048,7 +4010,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.599689+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.556921+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4067,7 +4029,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.612505+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.573207+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4086,7 +4048,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.638250+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.605990+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4105,7 +4067,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.770410+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.768405+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4124,7 +4086,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.055237+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.108682+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4143,7 +4105,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.111420+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.173238+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4162,7 +4124,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.153170+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.221720+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4181,7 +4143,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.261019+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.351711+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4200,26 +4162,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.908591+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0F62DGPRC",
-      "title": "Bambu Lab ABS Filament Navy Blue 1kg Refill",
-      "url": "https://www.amazon.com/dp/B0F62DGPRC",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0F62DGPRC.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "ABS",
-      "price": 21.0,
-      "priceIls": 71.0,
-      "priceDisplay": "$21 · ₪71",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.988074+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.569583+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4238,7 +4181,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.077405+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.799488+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4257,7 +4200,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.154140+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.897737+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4276,7 +4219,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.366392+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.162123+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4295,7 +4238,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.430332+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.244131+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4314,7 +4257,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.507957+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.443265+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4333,7 +4276,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.328355+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.433995+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4352,7 +4295,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.435362+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.568257+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4371,7 +4314,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.584642+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.751681+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4390,7 +4333,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.786246+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.141103+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4409,7 +4352,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.663362+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.218314+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4428,7 +4371,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.804133+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.405348+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4447,7 +4390,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.855225+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.487521+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4466,7 +4409,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.868073+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.503938+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4485,7 +4428,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.000771+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.684118+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4504,7 +4447,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.102942+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.832307+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4523,7 +4466,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.128477+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.865173+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4542,7 +4485,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.141260+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.881445+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4561,7 +4504,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.167098+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.914011+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4580,7 +4523,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.379237+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.178704+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4599,7 +4542,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.692122+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.506558+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4618,7 +4561,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.481485+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.410910+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4637,7 +4580,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.743633+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.735987+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4656,7 +4599,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.837035+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.849391+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4675,7 +4618,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.000261+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.044057+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4694,7 +4637,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.234063+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.319249+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4713,7 +4656,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.341678+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.450686+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4732,7 +4675,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.381814+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.500959+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4751,7 +4694,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.502481+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.651874+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4770,7 +4713,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.529502+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.685088+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4789,7 +4732,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.570820+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.735051+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0HDYSQTSS",
+      "title": "JAYO TPU 90A Flexible 3D Printer Filament 1.75mm, 1.1kg, White",
+      "url": "https://www.amazon.com/dp/B0HDYSQTSS",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0HDYSQTSS.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "TPU",
+      "price": 23.0,
+      "priceIls": 76.0,
+      "priceDisplay": "$23 · ₪76",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:28.917948+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4808,7 +4770,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.032385+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.303434+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4827,7 +4789,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.893622+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.552991+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4846,7 +4808,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.924205+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.586024+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4865,7 +4827,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.937127+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.602258+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4884,7 +4846,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.962649+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.651312+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4903,7 +4865,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.180685+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.930484+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4922,7 +4884,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.194410+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.947178+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4941,7 +4903,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.235199+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.996437+00:00",
       "source": "Deal4Real"
     },
     {
@@ -4960,64 +4922,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.275201+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0FGHJ7B8T",
-      "title": "Geeetech ASA Filament 1.75mm Orange, 1kg (2.2lbs) Spool 3D Printer Filament",
-      "url": "https://www.amazon.com/dp/B0FGHJ7B8T",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FGHJ7B8T.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "ASA",
-      "price": 23.0,
-      "priceIls": 76.0,
-      "priceDisplay": "$23 · ₪76",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.455826+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0FGHMFYL9",
-      "title": "Geeetech ASA Filament 1.75mm Blue, 1kg (2.2lbs) Spool 3D Printer Filament",
-      "url": "https://www.amazon.com/dp/B0FGHMFYL9",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FGHMFYL9.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "ASA",
-      "price": 23.0,
-      "priceIls": 76.0,
-      "priceDisplay": "$23 · ₪76",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.639107+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B00FG7CAT6",
-      "title": "Gizmo Dorks 1.75mm HIPS 3D Printer Filament 1kg 2.2lb Spool Yellow",
-      "url": "https://www.amazon.com/dp/B00FG7CAT6",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B00FG7CAT6.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "HIPS",
-      "price": 23.0,
-      "priceIls": 76.0,
-      "priceDisplay": "$23 · ₪76",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.705351+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.045413+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5036,7 +4941,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:21.524760+00:00",
+      "verifiedAt": "2026-12-31T19:51:33.527027+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5055,7 +4960,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.494768+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.427050+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5074,7 +4979,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.534309+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.475733+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5093,26 +4998,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.314914+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0B6F2LWNQ",
-      "title": "PLA Filament 1.75mm, Tri-Colors Gradient Silk PLA Filament Red/Blue/Green",
-      "url": "https://www.amazon.com/dp/B0B6F2LWNQ",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0B6F2LWNQ.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 24.0,
-      "priceIls": 80.0,
-      "priceDisplay": "$24 · ₪80",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.850034+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.417197+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5131,7 +5017,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.300502+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.601551+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5150,26 +5036,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.654987+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0HFJZYCTZ",
-      "title": "Polymaker Panchroma Matte PLA Bundle 250G, 3D Printer Filament",
-      "url": "https://www.amazon.com/dp/B0HFJZYCTZ",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0HFJZYCTZ.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 24.0,
-      "priceIls": 80.0,
-      "priceDisplay": "$24 · ₪80",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.758128+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.001399+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5188,7 +5055,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.956600+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.350610+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5207,7 +5074,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.027125+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.436969+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5226,7 +5093,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.829755+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.454726+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5245,7 +5112,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.221527+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.979990+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5264,7 +5131,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.468594+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.276777+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5283,7 +5150,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.481407+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.293203+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5302,7 +5169,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.612065+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.424293+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5321,7 +5188,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.573651+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.524482+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5340,7 +5207,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.850302+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.865979+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5359,7 +5226,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.890375+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.914850+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5378,7 +5245,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.069208+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.124882+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5397,7 +5264,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.193867+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.270430+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5416,7 +5283,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.207218+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.286645+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5435,7 +5302,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.408621+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.534485+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5454,7 +5321,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.448701+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.585054+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5473,7 +5340,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.462091+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.601891+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5492,7 +5359,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.475573+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.618602+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5511,7 +5378,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.489063+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.635291+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5530,7 +5397,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.542922+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.701798+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5549,7 +5416,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.652645+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.834898+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5568,7 +5435,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.666233+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.851634+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0F74F6MBQ",
+      "title": "Cookiecad TPU Filament Iridescent Glitter, Witches Blue, 1.75mm 1kg",
+      "url": "https://www.amazon.com/dp/B0F74F6MBQ",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0F74F6MBQ.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "TPU",
+      "price": 25.0,
+      "priceIls": 83.0,
+      "priceDisplay": "$25 · ₪83",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:28.934311+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5587,7 +5473,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.748843+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.987152+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5606,7 +5492,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.430905+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.740842+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5625,7 +5511,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.778618+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.356134+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0DJWT6QWS",
+      "title": "Cookiecad ABS Filament Rainbow Gradient, Mermaid, 1.75mm 1kg for 3D Printer",
+      "url": "https://www.amazon.com/dp/B0DJWT6QWS",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DJWT6QWS.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "ABS",
+      "price": 25.0,
+      "priceIls": 83.0,
+      "priceDisplay": "$25 · ₪83",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:31.438237+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5644,7 +5549,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.880898+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.520282+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5663,7 +5568,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.090182+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.815974+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5682,7 +5587,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.678952+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.489897+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5701,7 +5606,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.797073+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.800713+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5720,7 +5625,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.945334+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.979442+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5739,7 +5644,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.027712+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.076424+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5758,7 +5663,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.556705+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.718495+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5777,7 +5682,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.948463+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.198300+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5796,7 +5701,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.626982+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.966711+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5815,7 +5720,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.842631+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.211435+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0DCSNZ4K8",
+      "title": "Colored ASA Filament 1.75 +/- 0.02mm - UV/Rain/Heat Resistant Durable 3D Printer Filament, No Warping, Non Odor & Fumes - Perfect for Outdoor Functional Mechanical Parts, 1kg (2.2lbs) Spools",
+      "url": "https://www.amazon.com/dp/B0DCSNZ4K8",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0DCSNZ4K8.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "ASA",
+      "price": 26.0,
+      "priceIls": 86.0,
+      "priceDisplay": "$26 · ₪86",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:31.536622+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5834,7 +5758,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.572485+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.375146+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5853,7 +5777,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.625443+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.440635+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5872,7 +5796,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.770420+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.587519+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5891,7 +5815,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.798422+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.619822+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5910,7 +5834,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.046470+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.321211+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5929,7 +5853,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.328332+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.636126+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5948,7 +5872,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.069663+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.489069+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5967,7 +5891,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.677234+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.654437+00:00",
       "source": "Deal4Real"
     },
     {
@@ -5986,7 +5910,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.959103+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.995632+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6005,7 +5929,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.791310+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.040026+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6024,7 +5948,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.004404+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.268237+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6043,7 +5967,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.584848+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.914571+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6062,7 +5986,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.800438+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.158480+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6081,7 +6005,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.041510+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.092581+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6100,7 +6024,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.097423+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.157021+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6119,7 +6043,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.368428+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.484252+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6138,7 +6062,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.230132+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.532611+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6157,7 +6081,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.727722+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.290343+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6176,26 +6100,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.064554+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0H63H26PP",
-      "title": "ASA Filament 1.75mm, Yellow 1KG(2.2lbs), UV & Weather Resistant",
-      "url": "https://www.amazon.com/dp/B0H63H26PP",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H63H26PP.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "ASA",
-      "price": 29.0,
-      "priceIls": 96.0,
-      "priceDisplay": "$29 · ₪96",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.519939+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.766875+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6214,7 +6119,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.467896+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.394647+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6233,7 +6138,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.586718+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.540747+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6252,7 +6157,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.664269+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.638297+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6271,7 +6176,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.716416+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.703177+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6290,7 +6195,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.823981+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.833236+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6309,7 +6214,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.060680+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.339020+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6328,7 +6233,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.075142+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.357034+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6347,7 +6252,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.103316+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.391813+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6366,7 +6271,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.117329+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.409394+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6385,7 +6290,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.187711+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.479934+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6404,7 +6309,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.314457+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.618747+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6423,7 +6328,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.458862+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.775300+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6442,7 +6347,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.696822+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.053368+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6461,26 +6366,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.899099+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0H5K6GS78",
-      "title": "Panchroma Matte PLA 3D Printer Filament Bundle 2kg, Earth Brown+Wood Brown",
-      "url": "https://www.amazon.com/dp/B0H5K6GS78",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H5K6GS78.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "WOOD",
-      "price": 30.0,
-      "priceIls": 100.0,
-      "priceDisplay": "$30 · ₪100",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": false,
-      "shippingKnown": false,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.554438+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.281431+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6499,7 +6385,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.404714+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.211331+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6518,7 +6404,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.702965+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.686901+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6537,7 +6423,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.984787+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.385237+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6556,7 +6442,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.440726+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.362162+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6575,26 +6461,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.876896+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B09HTXM88F",
-      "title": "iSANMATE 3D Printer Filament Bundle, Glow in The Dark Filament Multicolor, Green, Blue and Blue-Green, PLA Filament 1.75 mm, Dimensional Accuracy +/- 0.03 mm, 250g X 4 Pack",
-      "url": "https://www.amazon.com/dp/B09HTXM88F",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B09HTXM88F.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 32.0,
-      "priceIls": 106.0,
-      "priceDisplay": "$32 · ₪106",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.807494+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.898545+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6613,7 +6480,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.668966+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.018695+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6632,7 +6499,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.720653+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.952034+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6651,7 +6518,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.472809+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.792532+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6670,7 +6537,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.870607+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.246446+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6689,7 +6556,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.650143+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.201997+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6708,7 +6575,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.975319+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.667827+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6727,7 +6594,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.013505+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.700431+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6746,7 +6613,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.288397+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.061722+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6765,7 +6632,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.532736+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.325825+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6784,7 +6651,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.863540+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.882240+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6803,7 +6670,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.258764+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.567175+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6822,7 +6689,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.556860+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.896852+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6841,7 +6708,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.547277+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.492034+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6860,7 +6727,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.690069+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.670696+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6879,7 +6746,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.976482+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.233234+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6898,7 +6765,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.744088+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.106123+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6917,7 +6784,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.791296+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.389010+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6936,7 +6803,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.817010+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.421815+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6955,7 +6822,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.248586+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.012756+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6974,7 +6841,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.274679+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.368061+00:00",
       "source": "Deal4Real"
     },
     {
@@ -6993,7 +6860,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.638944+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.818323+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7012,7 +6879,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.906450+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.145835+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7031,7 +6898,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.018391+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.285854+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7050,7 +6917,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.244285+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.549896+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7069,7 +6936,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.682894+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.036047+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7088,7 +6955,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.327738+00:00",
+      "verifiedAt": "2026-12-31T19:51:32.110948+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7107,7 +6974,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.777129+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.022311+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7126,7 +6993,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.892317+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.128282+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7145,7 +7012,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.920465+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.163367+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7164,7 +7031,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.418961+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.940906+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7183,7 +7050,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.459460+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.993147+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7202,7 +7069,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.357659+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.670976+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0H15CZF12",
+      "title": "ELEGOO PLA+ Filament 1.75mm Bundle Black/White/Grey/Space Grey 4KG | High Toughness PLA Plus, Dimensional Accuracy +/- 0.02mm, 4pcs 1kg Spools, Fits for Most FDM 3D Printers",
+      "url": "https://www.amazon.com/dp/B0H15CZF12",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H15CZF12.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA+",
+      "price": 39.0,
+      "priceIls": 129.0,
+      "priceDisplay": "$39 · ₪129",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:30.819453+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7221,7 +7107,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.568107+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.114678+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7240,7 +7126,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:16.625386+00:00",
+      "verifiedAt": "2026-12-31T19:51:27.589452+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7259,7 +7145,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.734711+00:00",
+      "verifiedAt": "2026-12-31T19:51:28.969567+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7278,7 +7164,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.878228+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.110824+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7297,7 +7183,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.990407+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.250685+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7316,7 +7202,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.201787+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.497558+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7335,7 +7221,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.342498+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.653461+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7354,7 +7240,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.410252+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.723427+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7373,26 +7259,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.500803+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0H6HWJJH1",
-      "title": "Silk Dual Color PLA Filament Bundle for Etina 3D Printer, 6x250g",
-      "url": "https://www.amazon.com/dp/B0H6HWJJH1",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0H6HWJJH1.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 40.0,
-      "priceIls": 133.0,
-      "priceDisplay": "$40 · ₪133",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.570839+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.826985+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7411,7 +7278,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.613000+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.949351+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7430,7 +7297,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.730160+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.088728+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7449,7 +7316,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.772175+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.123618+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7468,7 +7335,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.856643+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.228994+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7487,7 +7354,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.928237+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.316087+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7506,14 +7373,14 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.998758+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.402329+00:00",
       "source": "Deal4Real"
     },
     {
-      "asin": "B0FHDL6S62",
-      "title": "ELEGOO Matte PLA 3D Printer Filament 1.75mm Bundle 4KG Sunshine 4 Colors",
-      "url": "https://www.amazon.com/dp/B0FHDL6S62",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FHDL6S62.01.LZZZZZZZ.jpg",
+      "asin": "B0CHS6Z6S7",
+      "title": "ELEGOO Matte PLA 3D Printer Filament Bundle 4KG 1.75mm 4 Colors",
+      "url": "https://www.amazon.com/dp/B0CHS6Z6S7",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0CHS6Z6S7.01.LZZZZZZZ.jpg",
       "marketplace": "www.amazon.com",
       "material": "PLA",
       "price": 40.0,
@@ -7525,7 +7392,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.211527+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.523934+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7544,26 +7411,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.864161+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0FHDLRHX2",
-      "title": "ELEGOO Matte PLA 3D Printer Filament 1.75mm Bundle 4KG 4 Colors",
-      "url": "https://www.amazon.com/dp/B0FHDLRHX2",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FHDLRHX2.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 41.0,
-      "priceIls": 138.0,
-      "priceDisplay": "$41 · ₪138",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": false,
-      "shippingKnown": false,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.622171+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.093139+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7582,7 +7430,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.821770+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.057774+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7601,7 +7449,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.540920+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.097309+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7620,7 +7468,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.364755+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.871304+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7639,7 +7487,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:20.051795+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.750281+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7658,7 +7506,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.934415+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.180821+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7677,7 +7525,26 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.608639+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.167334+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GHNJVDCP",
+      "title": "Inslogic Pre-Dried PC-ABS Filament 1.75mm, Heat Resistant, White, 1kg",
+      "url": "https://www.amazon.com/dp/B0GHNJVDCP",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GHNJVDCP.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "ABS",
+      "price": 44.0,
+      "priceIls": 146.0,
+      "priceDisplay": "$44 · ₪146",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:31.634814+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7696,7 +7563,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.131378+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.426891+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7715,7 +7582,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.173662+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.462129+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7734,7 +7601,26 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.126645+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.576447+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0FHQ99C2X",
+      "title": "ABS Filament Flame Retardant UL94 V0 Fireproof FR-ABS 1kg 1.75mm Modified Fire Resistant 3D Printing Filament AMS-Compatible Engineering Grade",
+      "url": "https://www.amazon.com/dp/B0FHQ99C2X",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FHQ99C2X.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "ABS",
+      "price": 45.0,
+      "priceIls": 150.0,
+      "priceDisplay": "$45 · ₪150",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:31.783147+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7753,7 +7639,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.272708+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.584351+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7772,7 +7658,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.598963+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.931978+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7791,7 +7677,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.140705+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.593699+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7810,7 +7696,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.337644+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.836773+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7829,7 +7715,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.351180+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.854005+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7848,7 +7734,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.378397+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.888600+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7867,7 +7753,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.473002+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.010390+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7886,7 +7772,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.486521+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.027760+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7905,7 +7791,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.581589+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.131940+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7924,7 +7810,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.636305+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.184597+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7943,7 +7829,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.159549+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.444596+00:00",
       "source": "Deal4Real"
     },
     {
@@ -7962,26 +7848,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.255018+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0G4YWYCF3",
-      "title": "OVERTURE 4KG Bundle Matte PLA, Low Warp & Matte Surface 3D Printer Filament",
-      "url": "https://www.amazon.com/dp/B0G4YWYCF3",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0G4YWYCF3.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA",
-      "price": 48.0,
-      "priceIls": 160.0,
-      "priceDisplay": "$48 · ₪160",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": false,
-      "shippingKnown": false,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.197375+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.697639+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8000,7 +7867,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.445946+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.975624+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8019,7 +7886,26 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.486794+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.809860+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B072QYBD55",
+      "title": "MYNT3D - MP025-10M SuperPack ABS 3D Pen Filament Refills, 32 Color, 10m Each, Over 1kg",
+      "url": "https://www.amazon.com/dp/B072QYBD55",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B072QYBD55.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "ABS",
+      "price": 49.0,
+      "priceIls": 162.0,
+      "priceDisplay": "$49 · ₪162",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:32.407816+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8038,7 +7924,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.390183+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.705884+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8057,7 +7943,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.814696+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.176208+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8076,7 +7962,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.942348+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.333364+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8095,7 +7981,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.970769+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.367953+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8114,7 +8000,26 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.405455+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.923236+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0FDQ7JQ8N",
+      "title": "Conductive ABS Filament 1KG 1.75mm 3D Engineering Grade Filament",
+      "url": "https://www.amazon.com/dp/B0FDQ7JQ8N",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FDQ7JQ8N.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "ABS",
+      "price": 50.0,
+      "priceIls": 166.0,
+      "priceDisplay": "$50 · ₪166",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": true,
+      "shippingKnown": true,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:31.372508+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8133,7 +8038,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.376175+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.688521+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8152,7 +8057,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.269362+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.714867+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8171,7 +8076,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.283064+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.750261+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8190,7 +8095,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.528813+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.861598+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8209,7 +8114,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.828671+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.193938+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8228,7 +8133,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.444904+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.758084+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8247,7 +8152,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.089301+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.374467+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8266,7 +8171,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.514773+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.844368+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8285,7 +8190,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.432488+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.958108+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8304,7 +8209,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:17.835938+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.075351+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8323,7 +8228,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.913184+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.298726+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8342,26 +8247,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.595132+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0GDYD5WVZ",
-      "title": "SUNLU PLA+ 2.0 Filament 1.75mm, 250g Spool Bundle, 3D Printer Filament",
-      "url": "https://www.amazon.com/dp/B0GDYD5WVZ",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GDYD5WVZ.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PLA+",
-      "price": 60.0,
-      "priceIls": 200.0,
-      "priceDisplay": "$60 · ₪200",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": true,
-      "shippingKnown": true,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.286600+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.149620+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8380,7 +8266,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.083706+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.506512+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8399,26 +8285,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.500156+00:00",
-      "source": "Deal4Real"
-    },
-    {
-      "asin": "B0FS1ZHJNZ",
-      "title": "OVERTURE 10KG Bundle High Speed PETG Filament 1.75mm, 3D Printer Filament",
-      "url": "https://www.amazon.com/dp/B0FS1ZHJNZ",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B0FS1ZHJNZ.01.LZZZZZZZ.jpg",
-      "marketplace": "www.amazon.com",
-      "material": "PETG",
-      "price": 88.0,
-      "priceIls": 293.0,
-      "priceDisplay": "$88 · ₪293",
-      "oldPrice": null,
-      "oldPriceDisplay": "",
-      "discount": 0.0,
-      "freeShipping": false,
-      "shippingKnown": false,
-      "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.183146+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.044984+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8437,7 +8304,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.168506+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.628280+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8456,7 +8323,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.513819+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.062339+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8475,7 +8342,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.542792+00:00",
+      "verifiedAt": "2026-12-31T19:51:29.878991+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8494,7 +8361,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.225613+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.645783+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8513,7 +8380,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.296731+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.767479+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8532,7 +8399,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.240162+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.680302+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8551,7 +8418,45 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.112401+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.558655+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GM8QNLVG",
+      "title": "OVERTURE 10KG Bundle High Speed PLA+ 3D Printer Filament 1.75mm",
+      "url": "https://www.amazon.com/dp/B0GM8QNLVG",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GM8QNLVG.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA+",
+      "price": 120.0,
+      "priceIls": 399.0,
+      "priceDisplay": "$120 · ₪399",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:30.663009+00:00",
+      "source": "Deal4Real"
+    },
+    {
+      "asin": "B0GZWBVGYD",
+      "title": "ELEGOO Matte PLA 3D Printer Filament Bundle 10KG 1.75mm",
+      "url": "https://www.amazon.com/dp/B0GZWBVGYD",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B0GZWBVGYD.01.LZZZZZZZ.jpg",
+      "marketplace": "www.amazon.com",
+      "material": "PLA",
+      "price": 126.0,
+      "priceIls": 419.0,
+      "priceDisplay": "$126 · ₪419",
+      "oldPrice": null,
+      "oldPriceDisplay": "",
+      "discount": 0.0,
+      "freeShipping": false,
+      "shippingKnown": false,
+      "country": "IL",
+      "verifiedAt": "2026-12-31T19:51:30.733086+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8570,7 +8475,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.154649+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.611014+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8589,7 +8494,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.310381+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.784948+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8608,7 +8513,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.324048+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.802206+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8627,7 +8532,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.391901+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.905870+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8646,7 +8551,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.527373+00:00",
+      "verifiedAt": "2026-12-31T19:51:31.079806+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8665,7 +8570,7 @@
       "freeShipping": true,
       "shippingKnown": true,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:18.884882+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.263989+00:00",
       "source": "Deal4Real"
     },
     {
@@ -8684,7 +8589,7 @@
       "freeShipping": false,
       "shippingKnown": false,
       "country": "IL",
-      "verifiedAt": "2026-12-31T14:29:19.097842+00:00",
+      "verifiedAt": "2026-12-31T19:51:30.541301+00:00",
       "source": "Deal4Real"
     }
   ]
